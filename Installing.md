@@ -1,6 +1,38 @@
+# Using an installer
+
+Not yet available. 
+
+# Building from source
+
+Clone the Xolmis repository or download its source code.
+
+## Folder structure
+
+- **bin**: DLL libraries needed by Xolmis.
+- **components**: Custom components needed by Xolmis.
+- **languages**: Files to translate Xolmis UI.
+- **source**: Source files of Xolmis.
+  - **dialogs**: All kinds of custom dialogs.
+  - **edit_dialogs**: Dialogs for record editing.
+  - **types**: Libraries files with methods and variables used throughout Xolmis source.
+- **source_docs**: Source documentation.
+
+## Requirements
+
+You need to have installed on your computer:
+
+- [Lazarus](https://www.lazarus-ide.org/) 2.2+.
+- [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus).
+
+### Database libraries
+
+- [**SQLite**](https://sqlite.org/): `sqlite3.dll` 3.43+; provided in the [`bin`](https://github.com/cbeier-studio/Xolmis/tree/main/bin) folder, needs to be in the executable folder.
+
+## Dependencies
+
 Dependencies needed to build the Xolmis from source.
 
-## Comes with FPC/Lazarus
+### Comes with FPC/Lazarus
 
 - [**FCL**](https://wiki.freepascal.org/FCL): `FCL` 1.0.1
 - [**LCL**](https://wiki.freepascal.org/LCL): `LCL` 3.0.0.2
@@ -9,7 +41,7 @@ Dependencies needed to build the Xolmis from source.
 - [**SDF**](https://wiki.freepascal.org/SDF): `SDFLaz` 0.1.1
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
 
-## Online Package Manager
+### Online Package Manager
 
 - [**HtmlViewer**](https://github.com/BerndGabriel/HtmlViewer): `FrameViewer09` 11.8
 - [**IBX**](http://www.mwasoftware.co.uk/ibx): `ibcontrols` 2.5.0.9999, `dclibx` 2.5.0.9999
@@ -58,14 +90,11 @@ end;
 
 ² Planned to be replaced.
 
-## Custom packages
+### Custom packages
 
 - **CBS**: `cbs_pack` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
 
-## Other packages
+### Other packages
 
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; needs to be downloaded from Lazarus Code and Component Repository and installed manually.
 
-## Database libraries
-
-- [**SQLite**](https://sqlite.org/): `sqlite3.dll` 3.43+; provided in the [`bin`](https://github.com/cbeier-studio/Xolmis/tree/main/bin) folder, needs to be in the executable folder.
