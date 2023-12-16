@@ -1,6 +1,7 @@
 # Using an installer
 
-Not yet available. 
+> [!NOTE]
+> Not yet available. 
 
 # Building from source
 
@@ -26,7 +27,10 @@ You need to have installed on your computer:
 
 ### Database libraries
 
-- [**SQLite**](https://sqlite.org/): `sqlite3.dll` 3.43+; provided in the [`bin`](https://github.com/cbeier-studio/Xolmis/tree/main/bin) folder, needs to be in the executable folder.
+- [**SQLite**](https://sqlite.org/): `sqlite3.dll` 3.43+; provided in the [`bin`](https://github.com/cbeier-studio/Xolmis/tree/main/bin) folder. 
+
+> [!IMPORTANT]
+> The `sqlite3.dll` needs to be in the same folder as the executable `Xolmis.exe`.
 
 ## Dependencies
 
