@@ -15,14 +15,14 @@ Clone the Xolmis repository or download its source code.
 - **source**: Source files of Xolmis.
   - **dialogs**: All kinds of custom dialogs.
   - **edit_dialogs**: Dialogs for record editing.
-  - **types**: Libraries files with methods and variables used throughout Xolmis source.
-- **source_docs**: Source documentation.
+  - **types**: Library files with methods and variables used throughout Xolmis source.
+- **source_docs**: Source documentation files.
 
 ## Requirements
 
 You need to have installed on your computer:
 
-- [Lazarus](https://www.lazarus-ide.org/) 2.2+.
+- [Lazarus](https://www.lazarus-ide.org/) 3.0+ (older versions will probably fail).
 - [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus).
 
 ### Database libraries
