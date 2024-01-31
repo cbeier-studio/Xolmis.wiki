@@ -56,43 +56,11 @@ Dependencies needed to build the Xolmis from source.
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
 - [**LazUpdate**](https://wiki.freepascal.org/LazAutoUpdater): `lazupdate` 0.3.8
-- [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls)¹: `atflatcontrols_package` 2.1
-- **Virtual DB Grid**²: `virtualdbgrid_package` 0.1
-- [**RX**](https://wiki.freepascal.org/RXfpc)²: `rxnew` 3.4.1.234
+- [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls): `atflatcontrols_package` 2.1
+- **Virtual DB Grid**¹: `virtualdbgrid_package` 0.1
+- [**RX**](https://wiki.freepascal.org/RXfpc)¹: `rxnew` 3.4.1.234
 
-¹ Modifications in `atTabs.pas`:
-1. Comment the first 3 lines in the `GetTabBgColor_Active` function:
-
-```pascal
-function TATTabs.GetTabBgColor_Active(AIndex: integer): TColor;
-var
-  Data: TATTabData;
-begin
-  //if GetTabFlatEffective(AIndex) then
-  // Result:= FColorBg
-  //else
-  Result:= FColorTabActive;
-
-  ...
-end;
-```
-
-2. Comment the first 3 lines in the `GetTabXColors` procedure:
-
-```pascal
-procedure TATTabs.GetTabXColors(AIndex: integer; AMouseOverX: boolean;
-  out AColorXBg, AColorXBorder, AColorXMark: TColor);
-begin
-  //if GetTabFlatEffective(AIndex) then
-  // AColorXBg:= FColorBg
-  //else
-  AColorXBg:= FColorCloseBg;
-
-  ...
-end;
-```
-
-² Planned to be replaced.
+¹ Planned to be replaced.
 
 ### Custom packages
 
