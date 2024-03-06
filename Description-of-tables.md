@@ -1,6 +1,6 @@
 Here you have the descriptions of fields for each table from Xolmis.
 
-## Institutions
+# Institutions
 
 Universities, laboratories, museums, organizations, businesses, etc.
 
@@ -20,7 +20,7 @@ Universities, laboratories, museums, organizations, businesses, etc.
 | Telephone | Phone number used to contact the institution |
 | Notes | Other information about the institution |
 
-## Researchers
+# Researchers
 
 People that participate in research, projects, collection, media authoring, etc.
 
@@ -56,7 +56,7 @@ People that participate in research, projects, collection, media authoring, etc.
 | Website | Personal website address |
 | Notes | Any other information about the person |
 
-## Projects
+# Projects
 
 Research projects.
 
@@ -72,9 +72,9 @@ Research projects.
 | Abstract | Project abstract |
 | Notes | Any other information about the project |
 
-### Project members
+## Project members
 
-## Permits
+# Permits
 
 Research and collection permits.
 
@@ -88,7 +88,7 @@ Research and collection permits.
 | Expire date | Date when the permit will expire |
 | Notes | Any other information about the permit |
 
-## Gazetteer
+# Gazetteer
 
 Hierarchical catalog of toponyms.
 
@@ -111,7 +111,7 @@ Hierarchical catalog of toponyms.
 | Full name | Site name with hierarchy |
 | Site name on eBird | Site name as it is on eBird, for import purposes |
 
-## Sampling plots
+# Sampling plots
 
 Sampling plots, transects, points, mistnet stations, etc.
 
@@ -125,16 +125,16 @@ Sampling plots, transects, points, mistnet stations, etc.
 | Description | Brief description of the sampling plot |
 | Notes | Any other information about the sampling plot |
 
-### Permanent nets
+## Permanent nets
 
-## Taxa
+# Taxa
 
 > [!NOTE]
 > Taxa is a read-only table.
 
-## Botanic taxa
+# Botanic taxa
 
-## Expeditions
+# Expeditions
 
 Field expeditions, campaigns.
 
@@ -147,17 +147,17 @@ Field expeditions, campaigns.
 | Project | Project that the expedition is linked |
 | Description | A brief description of the expedition |
 
-## Surveys
+# Surveys
 
-### Survey members
+## Survey members
 
-### Net effort
+## Net effort
 
-### Weather log
+## Weather log
 
-## Sightings
+# Sightings
 
-## Methods
+# Methods
 
 Field methods.
 
@@ -168,26 +168,26 @@ Field methods.
 | Method name on eBird | Equivalent name of the method on eBird, for import purposes |
 | Description | A brief description of the method to help identify it |
 
-## Specimens
+# Specimens
 
-### Specimen preparations
+## Specimen preparations
 
-## Bands
+# Bands
 
-## Individuals
+# Individuals
 
-## Captures
+# Captures
 
-## Molts
+# Molts
 
-## Nests
+# Nests
 
-## Nest revisions
+# Nest revisions
 
-## Eggs
+# Eggs
 
-## Image gallery
+# Image gallery
 
-## Audio gallery
+# Audio gallery
 
-## Attachments
+# Attachments
