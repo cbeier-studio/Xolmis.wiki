@@ -256,37 +256,37 @@ Sightings of bird species and/or individuals.
 
 | Field | Description |
 | --- | --- |
-| Observer | |
-| Method | |
-| Locality | |
+| Observer | The observer selected from the Researchers table |
+| Method | The method used when sighted the bird |
+| Locality | Site where the bird was sighted |
 | Longitude | X axis/longitude of the geographical coordinate |
 | Latitude | Y axis/latitude of the geographical coordinate |
-| Date | |
-| Time | |
-| Taxon | |
-| Individual | |
-| Quantity | |
-| Distance | |
-| Detection type | |
-| Breeding/behavior code | |
-| Mackinnon list number | |
-| Captured | |
-| Seen | |
-| Heard | |
-| Photographed | |
-| Audio recorded | |
-| Number of new captures | |
-| Number of recaptures | |
-| Number of unbanded | |
-| Number of males | |
-| Number of females | |
-| Number of birds not sexed | |
-| Number of adults | |
-| Number of immatures | |
-| Number of birds not aged | |
-| Record is on eBird | |
-| Outside the sampling | |
-| Notes | |
+| Date | The date of the sighting |
+| Time | The time when the bird was sighted |
+| Taxon | The taxon sighted |
+| Individual | The individual sighted |
+| Quantity | Number of individuals sighted |
+| Distance | The distance from the transect or the observer, in meters |
+| Detection type | How the bird was detected:  |
+| Breeding/behavior code | eBird breeding/behavior code |
+| Mackinnon list number | In which Mackinnon list the sighting is |
+| Captured | Check if the bird/taxon was captured |
+| Seen | Check if the bird/taxon was seen |
+| Heard | Check if the bird/taxon was heard |
+| Photographed | Check if the bird/taxon was photographed |
+| Audio recorded | Check if the bird/taxon was recorded in audio |
+| Number of new captures | How many birds were captured for the first time |
+| Number of recaptures | How many birds were captured again |
+| Number of unbanded | How many birds captured were not banded |
+| Number of males | How many birds were males |
+| Number of females | How many birds were females |
+| Number of birds not sexed | How many birds you were not able to sex |
+| Number of adults | How many birds were adults |
+| Number of immatures | How many birds were immatures or juveniles |
+| Number of birds not aged | How many birds you were not able to age |
+| Record is on eBird | Check if the sighting is also on eBird |
+| Outside the sampling | Check if the sighting was done outside of the regular sampling |
+| Notes | Any other info about the sighting |
 
 # Methods
 
@@ -305,17 +305,17 @@ Samples collected.
 
 | Field | Description |
 | --- | --- |
-| Field number | |
-| Type | |
-| Collection date | |
-| Locality | |
+| Field number | Code used to identify the sample |
+| Type | The type of sample collected |
+| Collection date | Date of collection |
+| Locality | Site where the sample was collected |
 | Longitude | X axis/longitude of the geographical coordinate |
 | Latitude | Y axis/latitude of the geographical coordinate |
-| Taxon | |
-| Individual | |
-| Nest | |
-| Egg | |
-| Notes | |
+| Taxon | The taxon to which the sample pertains |
+| Individual | The individual bird to which the sample pertains |
+| Nest | The nest to which the sample pertains |
+| Egg | The egg to which the sample pertains |
+| Notes | Any other info about the sample collected |
 
 ## Collectors
 
@@ -323,7 +323,7 @@ People wich collected the sample.
 
 | Field | Description |
 | --- | --- |
-| Collector | |
+| Collector | Person involved in the collection of the sample |
 
 ## Specimen preparations
 
@@ -331,32 +331,32 @@ Each preparation made from the sample.
 
 | Field | Description |
 | --- | --- |
-| Accession number | |
-| Type | |
-| Duplicate number | |
-| Date | |
-| Preparer | |
-| Notes | |
+| Accession number | Accession number received after preparation |
+| Type | The type of preparation, what was made of the sample |
+| Duplicate number | Sequential duplicate number for the accession |
+| Date | Date of preparation |
+| Preparer | Person who prepared the sample |
+| Notes | Any other info about the preparation |
 
 # Bands
 
-Stock of bird bands, retrieved bands.
+Stock of bird bands or retrieved bands.
 
 | Field | Description |
 | --- | --- |
-| Size | |
-| Number | |
-| Prefix | |
-| Suffix | |
-| Type | |
-| Color | |
-| Status | |
-| Reported | |
-| Source | |
-| Supplier | |
-| Carrier | |
-| Project | |
-| Notes | |
+| Size | Size of the band in CEMAVE standard (Brazil) |
+| Number | Unique number for the band in its size |
+| Prefix | Additional prefix of the band |
+| Suffix | Additional suffix of the band |
+| Type | Type of band |
+| Color | Color of the band |
+| Status | Status of the band: |
+| Reported | Check if the band fate was already reported |
+| Source | How the band was obtained or retrieved |
+| Supplier | The supplier of the band |
+| Carrier | Person who is/was with the band |
+| Project | If the band is linked to a specific project |
+| Notes | Any other info about the band |
 
 # Individuals
 
