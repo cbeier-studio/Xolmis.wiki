@@ -364,25 +364,25 @@ Each captured or monitored bird individuals.
 
 | Field | Description |
 | --- | --- |
-| Taxon | |
-| Band | |
-| Banding date | |
-| Double band | |
-| Removed band | |
-| Band change date | |
-| Right tarsus | |
-| Left tarsus | |
-| Right leg | |
-| Left leg | |
-| Birth date | |
-| Death date | |
-| Sex | |
-| Age | |
-| Nest | |
-| Father | |
-| Mother | |
-| Recognizable markings | |
-| Notes | |
+| Taxon | The taxon of the individual |
+| Band | The bird band of the individual |
+| Banding date | Date when the bird was banded |
+| Double band | Additional band |
+| Removed band | The band that was removed and replaced by the above band |
+| Band change date | Date when the band was replaced |
+| Right tarsus | Bands and colored bands on the right tarsus (below the joint) |
+| Left tarsus | Bands and colored bands on the left tarsus (below the joint) |
+| Right leg | Bands and colored bands on the right tarsus (above the joint) |
+| Left leg | Bands and colored bands on the left tarsus (above the joint) |
+| Birth date | Date of birth of the individual, it could be approximated |
+| Death date | Date of death of the individual, it could be approximated |
+| Sex | Sex of the individual: male, female, unknown |
+| Age | Age of the individual: |
+| Nest | Which nest where the bird was born |
+| Father | Bird which is the father of the individual |
+| Mother | Bird which is the mother of the individual |
+| Recognizable markings | Description of any visible and recognizable markings |
+| Notes | Any other info about the individual |
 
 # Captures
 
@@ -519,18 +519,18 @@ Revisions of the nest, with egg and nestling quantities.
 
 | Field | Description |
 | --- | --- |
-| Nest revision date | |
-| Nest revision time | |
-| Observer 1-2 | |
-| Stage | | 
-| Status | |
-| Number of eggs (host) | |
-| Number of nestlings (host) | |
-| Nidoparasite taxon | |
-| Number of nidoparasite eggs | |
-| Number of nidoparasite nestlings | |
-| Parasitized by Philornis sp. larvae | |
-| Notes | |
+| Nest revision date | Date when the nest was revised |
+| Nest revision time | Time when the nest was revised |
+| Observer 1-2 | The observers who did the revision |
+| Stage | In which stage the nest was: building, laying, incubating, hatching, nestling, unknown | 
+| Status | Status of the nest: inactive, active, unknown |
+| Number of eggs (host) | Number of eggs from the taxon that owns the nest |
+| Number of nestlings (host) | Number of nestlings from the taxon that owns the nest |
+| Nidoparasite taxon | Taxon of the nidoparasite |
+| Number of nidoparasite eggs | Number of eggs from the nidoparasite |
+| Number of nidoparasite nestlings | Number of nestlings from the nidoparasite |
+| Parasitized by Philornis sp. larvae | Check if the nestling were parasitized by Philornis' larvae |
+| Notes | Any other info about the nest |
 
 # Eggs
 
@@ -538,9 +538,9 @@ Eggs measurements and monitoring.
 
 | Field | Description |
 | --- | --- |
-| Field number | |
-| Egg number | |
-| Measurement date | |
+| Field number | Identifier of the egg or nest |
+| Egg number | Sequential number of the egg in the nest |
+| Measurement date | Date when the egg was measured |
 | Taxon | |
 | Observer | |
 | Individual hatched | |
