@@ -244,10 +244,10 @@ Log of weather conditions.
 | Cloud cover | Percentage of sky covered by clouds |
 | Temperature | Temperature in Celsius degrees |
 | Precipitation | Type of precipitation: None, Fog, Mist, Drizzle, Rain |
-| Accumulated rainfall | In milimeters |
+| Accumulated rainfall | In millimeters |
 | Wind speed | In Beaufort scale and in km/h |
 | Relative humidity | Percentage of humidity in the air |
-| Atmospheric pressure | In mPa |
+| Atmospheric pressure | In millipascal (mPa) |
 | Notes | Any other info about the weather |
 
 # Sightings
@@ -319,7 +319,7 @@ Samples collected.
 
 ## Collectors
 
-People wich collected the sample.
+People which collected the sample.
 
 | Field | Description |
 | --- | --- |
@@ -390,68 +390,68 @@ Capture events, measurements, qualitative info.
 
 | Field | Description |
 | --- | --- |
-| Survey | |
-| Locality | |
-| Capture date | |
-| Capture time | |
-| Bander | |
-| Annotator | |
-| Type | |
-| Mistnet | |
+| Survey | In which sampling event the capture happened |
+| Locality | Site where the capture happened |
+| Capture date | Date when the capture happened |
+| Capture time | Time when the capture happened |
+| Bander | Person who banded the bird |
+| Annotator | Person who recorded the data of the bird |
+| Type | Type of capture: new capture, recapture, same day, band change |
+| Mistnet | In which mistnet the capture happened |
 | Longitude | X axis/longitude of the geographical coordinate |
 | Latitude | Y axis/latitude of the geographical coordinate |
-| Taxon | |
-| Band | |
-| Removed band | |
-| Right tarsus | |
-| Left tarsus | |
-| Age | |
-| Escaped | |
-| Status | |
-| Cloacal protuberance | |
-| Brood patch | |
-| Subcutaneous fat | |
-| Body molt | |
-| Flight feathers molt | |
-| Flight feathers wear | |
-| Right wing chord | |
-| First secondary chord | |
-| Tail length | |
-| Tarsus length | |
-| Tarsus diameter | |
-| Weight | |
-| Skull length | |
-| Exposed culmen | |
-| Nostril to bill tip | |
-| Bill width | |
-| Bill height | |
-| Total length | |
-| Total culmen | |
-| Philornis larvae quantity | |
-| Kipp's index | |
-| Molt limits | |
-| Skull ossification | |
-| Molt cycle | |
-| How was aged | |
-| Sex | |
-| How was sexed | |
-| Notes | |
-| Blood | |
-| Feather(s) | |
-| Feces | |
-| Parasite(s) | |
-| Audio(s) | |
-| Photos | |
-| Claw | |
-| Specimen (whole) | |
-| Photographer 1-2 | |
-| Camera | |
-| First photo number | |
-| Last photo number | |
-| Field number | |
-| Hemoglobin | |
-| Hematocrit | |
-| Glucose | |
+| Taxon | The taxon of the bird captured |
+| Band | The band of the bird captured |
+| Removed band | The replaced band |
+| Right tarsus | Bands and colored bands combination in the right tarsus (below the joint) |
+| Left tarsus | Bands and colored bands combination in the left tarsus (below the joint) |
+| Age | Age of the bird captured: |
+| Escaped | Check if the bird escaped before the complete measurement process |
+| Status | Status of the bird when released: |
+| Cloacal protuberance | Code for cloacal protuberance: |
+| Brood patch | Code for brood patch: |
+| Subcutaneous fat | Code for subcutaneous fat: |
+| Body molt | Code for body molt: |
+| Flight feathers molt | Code for flight feathers molt: |
+| Flight feathers wear | Code for flight feathers wear: |
+| Right wing chord | Right wing chord measurement in millimeters |
+| First secondary chord | First secondary chord measurement in millimeters |
+| Tail length | Tail length measurement in millimeters |
+| Tarsus length | Tarsus length measurement in millimeters |
+| Tarsus diameter | Tarsus diameter measurement in millimeters |
+| Weight | Bird weight in grams |
+| Skull length | Skull length measurement in millimeters |
+| Exposed culmen | Exposed culmen length measurement in millimeters |
+| Nostril to bill tip | Nostril to bill tip distance measurement in millimeters |
+| Bill width | Bill width measurement in millimeters |
+| Bill height | Bill height measurement in millimeters |
+| Total length | Total length measurement in millimeters |
+| Total culmen | Total culmen length measurement in millimeters |
+| Philornis larvae quantity | Number of larvae of Philornis found parasitizing the individual |
+| Kipp's index | Right wing chord - first secondary chord = Kipp's index (automatic) |
+| Molt limits | Codes of molt limits: |
+| Skull ossification | Code of skull ossification: |
+| Molt cycle | Code of the molt cycle: |
+| How was aged | Codes of how the bird was aged: |
+| Sex | Sex of the bird captured: male, female, unknown |
+| How was sexed | Codes of how the bird was sexed: |
+| Notes | Any other info about the bird captured |
+| Blood | Check if blood samples were collected |
+| Feather(s) | Check if feathers were collected |
+| Feces | Check if feces were collected |
+| Parasite(s) | Check if parasites were collected |
+| Audio(s) | Check if audio was recorded |
+| Photos | Check if the bird was photographed |
+| Claw | Check if claw sample was collected |
+| Specimen (whole) | Check if the bird was collected whole |
+| Photographer 1-2 | People who photographed the bird captured |
+| Camera | Camera used to photograph the bird |
+| First photo number | Sequential number of the first photo for a bird |
+| Last photo number | Sequential number of the last photo for a bird |
+| Field number | Identifier for the capture |
+| Hemoglobin | Hemoglobin measurement in g/dL |
+| Hematocrit | Hematocrit measurement in mm³ |
+| Glucose | Blood glucose measurement in mg/dL |
 
 # Molts
 
@@ -459,21 +459,21 @@ Molt assessments.
 
 | Field | Description |
 | --- | --- |
-| Date | |
-| Time | |
-| Bander | |
-| Survey | |
-| P1-10 | |
-| S1-9 | |
-| R1-6 | |
-| PC1-9 | |
-| Al1-3 | |
-| GC1-10 | |
-| MC | |
-| LC | |
-| CC | |
-| Growth bar width | |
-| Notes | |
+| Date | Date of the molt assessment |
+| Time | Time of the molt assessment |
+| Bander | Person who did the molt assessment |
+| Survey | In which sampling event the molt assessment occurred |
+| P1-10 | Assessment of primary flight feathers |
+| S1-9 | Assessment of secondary flight feathers |
+| R1-6 | Assessment of rectrices (tail feathers) |
+| PC1-9 | Assessment of primary coverts |
+| Al1-3 | Assessment of alulae |
+| GC1-10 | Assessment of great coverts |
+| MC | Assessment of median coverts as a cluster |
+| LC | Assessment of lesser coverts as a cluster |
+| CC | Assessment of carpal covert |
+| Growth bar width | Measurement of growth bar in millimeters |
+| Notes | Any other info about the molt of the bird captured |
 
 # Nests
 
@@ -481,37 +481,37 @@ Nesting events, nest measurements, descriptions.
 
 | Field | Description |
 | --- | --- |
-| Taxon | |
-| Field number | |
-| Fate | |
-| Nest encounter date | |
-| Last date | |
-| Project | |
-| Observer | |
-| Locality | |
+| Taxon | Taxon of the nest owner |
+| Field number | Identifier of the nest |
+| Fate | Fate of the nest: unknown, lost, success |
+| Nest encounter date | Date when the nest was found |
+| Last date | Last date when the nest was seen active |
+| Project | Project to which the nest is linked |
+| Observer | Person who found and monitored the nest |
+| Locality | Site where the nest is |
 | Longitude | X axis/longitude of the geographical coordinate |
 | Latitude | Y axis/latitude of the geographical coordinate |
-| Nest description | |
-| Productivity | |
-| Support type | |
-| Height at ground level | |
-| Support plant 1-2 | |
-| Plant height | |
-| Stem thickness | |
-| Greater plant diameter | |
-| Lesser plant diameter | |
-| Days building | |
-| Days incubating | |
-| Nestling-days | |
-| Total active-days | |
-| Internal diameter | |
-| External diameter | |
-| Internal height | |
-| External height | |
-| Distance from plant edge | |
-| Distance from plant center | |
-| Cover | |
-| Notes | |
+| Nest description | Brief description of the nest |
+| Productivity | Nest productivity as the number of fledglings that left the nest |
+| Support type | Type of structure/substrate where the nest was built |
+| Height at ground level | In centimeters |
+| Support plant 1-2 | Plant species used as support for the nest |
+| Plant height | In centimeters |
+| Stem thickness | In centimeters |
+| Greater plant diameter | In centimeters |
+| Lesser plant diameter | In centimeters |
+| Days building | In how many days the nest was built |
+| Days incubating | In how many days the eggs were incubated |
+| Nestling-days | In how many days the nestlings left the nest |
+| Total active-days | The total number of days in which the nest was active |
+| Internal diameter | Diameter of the nest measured in the internal part |
+| External diameter | Diameter of the nest measured in the external part |
+| Internal height | Height of the nest measured in the internal part |
+| External height | Height of the nest measured in the external part |
+| Distance from plant edge | Position of the nest relative to the edge of the support plant |
+| Distance from plant center | Position of the nest relative to the center of the support plant |
+| Cover | Percentage of cover above the nest by stems, branches, and leaves |
+| Notes | Any other info about the nest |
 
 # Nest revisions
 
@@ -541,20 +541,20 @@ Eggs measurements and monitoring.
 | Field number | Identifier of the egg or nest |
 | Egg number | Sequential number of the egg in the nest |
 | Measurement date | Date when the egg was measured |
-| Taxon | |
-| Observer | |
-| Individual hatched | |
-| Format | |
-| Phase | |
-| Eggshell color | |
-| Eggshell pattern | |
-| Eggshell texture | |
-| Width | |
-| Length | |
-| Mass | |
-| Volume | |
-| Hatched | |
-| Notes | |
+| Taxon | Taxon of the egg |
+| Observer | Person who measured the egg |
+| Individual hatched | Which individual bird hatched from the egg |
+| Format | Shape of the egg: |
+| Phase | Phase in which the egg is: |
+| Eggshell color | Color of the eggshell field |
+| Eggshell pattern | Pattern of coloring of the eggshell: |
+| Eggshell texture | Texture of the eggshell: |
+| Width | Largest width of the egg in millimeters |
+| Length | Length of the egg in millimeters |
+| Mass | Mass of the egg in grams |
+| Volume | Estimated volume of the egg in mm³ (automatic) |
+| Hatched | Check if the nestling hatched |
+| Notes | Any other info about the egg |
 
 # Image gallery
 
