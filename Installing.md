@@ -1,5 +1,18 @@
 # Using an installer
 
+## Windows
+
+1. Download the installer from the Releases page.
+2. Run the installer and follow the instructions shown.
+3. Before running Xolmis, see First steps.
+
+## Linux
+
+> [!NOTE]
+> Not yet available. 
+
+## MacOS
+
 > [!NOTE]
 > Not yet available. 
 
@@ -44,23 +57,23 @@ Dependencies needed to build the Xolmis from source.
 - [**SQLDB**](https://wiki.freepascal.org/SQLdb_Package): `SQLDBLaz` 1.0.2
 - [**SDF**](https://wiki.freepascal.org/SDF): `SDFLaz` 0.1.1
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
+- [**LazDBExport**](https://wiki.freepascal.org/lazdbexport): `lazdbexport` 1.0
 
 ### Online Package Manager
 
 - [**HtmlViewer**](https://github.com/BerndGabriel/HtmlViewer): `FrameViewer09` 11.8
 - [**IBX**](http://www.mwasoftware.co.uk/ibx): `ibcontrols` 2.5.0.9999, `dclibx` 2.5.0.9999
 - [**DCPCrypt**](https://wiki.lazarus.freepascal.org/DCPcrypt): `dcpcrypt` 2.0.4.2
-- [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0
+- [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 - [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
-- [**LazUpdate**](https://wiki.freepascal.org/LazAutoUpdater): `lazupdate` 0.3.8
-- [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls): `atflatcontrols_package` 2.1
+- [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16
+- [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls) (fork): `atflatcontrols_package` 2.1
 - **Virtual DB Grid**¹: `virtualdbgrid_package` 0.1
-- [**RX**](https://wiki.freepascal.org/RXfpc)¹: `rxnew` 3.4.1.234
-
-¹ Planned to be replaced.
+- [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
+- [**RX**](https://wiki.freepascal.org/RXfpc): `rxnew` 3.4.1.234
 
 ### Custom packages
 
