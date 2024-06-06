@@ -4,6 +4,8 @@ The search field appears in the right-top corner of the window when a tab with d
 
 Just type the value that you want to search in the field. You get the search results as you type, and it supports partial values.
 
+![search field](https://github.com/cbeier-studio/Xolmis/assets/109050697/6185f585-b015-4573-927f-de3db3050f1f)
+
 ## Search the exact value
 
 To search the exact value, start typing `=` (equal) and the value you are looking for. _E.g._: `=abc`
