@@ -1,6 +1,6 @@
 # Quick export
 
-To use the quick export feature, search and filter the data as you see fit. Then click on the share button. It will open the export dialog.
+To use the quick export feature, [search and filter](https://github.com/cbeier-studio/Xolmis/wiki/Search-and-filtering-data) the data as you see fit. Then click on the share button. It will open the export dialog.
 
 ![Export dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/0258dcb6-e012-4af9-84bc-fbb94c155bdc)
 
