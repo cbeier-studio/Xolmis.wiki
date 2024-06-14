@@ -67,13 +67,14 @@ Dependencies needed to build the Xolmis from source.
 - [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 - [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
-- [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7
+- [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7+
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
 - [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16
 - [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls) (fork): `atflatcontrols_package` 2.1
-- **Virtual DB Grid**¹: `virtualdbgrid_package` 0.1
+- **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
 - [**RX**](https://wiki.freepascal.org/RXfpc): `rxnew` 3.4.1.234
+- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+
 
 ### Custom packages
 
