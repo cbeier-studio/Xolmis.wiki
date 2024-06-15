@@ -1,40 +1,16 @@
-# Welcome to the Xolmis wiki!
+Welcome to the Xolmis wiki! Here you can find the documentation of Xolmis project.
 
-Here you can find the documentation of Xolmis project.
+# Topics
 
-## Table of contents
+## Getting started
+- [Installing](https://github.com/cbeier-studio/Xolmis/wiki/Installing)
+- [Connections](https://github.com/cbeier-studio/Xolmis/wiki/Connections)
 
-- Installing
-- Getting started
-- Settings
-- Connections
-- Users
-- Managing data
-- Institutions
-- Researchers
-- Projects
-- Permits
-- Gazetteer
-- Sampling plots
-- Taxa
-- Botanic taxa
-- Expeditions
-- Surveys
-- Sightings
-- Methods
-- Specimens
-- Bands
-- Individuals
-- Captures
-- Molts
-- Nests
-- Eggs
-- Coordinates converter
-- Import data
-- Export data
-- Image gallery
-- Audio gallery
-- Attachments
-- Print reports
+## General
+- [Search and filtering data](https://github.com/cbeier-studio/Xolmis/wiki/Search-and-filtering-data)
+- [Exporting data](https://github.com/cbeier-studio/Xolmis/wiki/Exporting-data)
+
+## Collection
+- [Bands (Rings)](https://github.com/cbeier-studio/Xolmis/wiki/Bands-(Rings))
 
 If you did not find what you were looking for, please let me know. 
