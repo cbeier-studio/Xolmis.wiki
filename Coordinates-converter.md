@@ -1,4 +1,4 @@
-Xolmis have a tool to convert geographical coordinates (only WGS84). It is accessible in the top menu **Geo** -> **Converter**. It will open in a new tab.
+Xolmis have a tool to convert geographical coordinates (only WGS84). It is accessible in the top menu **Geo** → **Converter**. It will open in a new tab.
 
 > [!Important]
 > The coordinates need to be informed in the following order and separated by `;` (semicolon): `longitude`; `latitude`.
@@ -9,7 +9,7 @@ Xolmis have a tool to convert geographical coordinates (only WGS84). It is acces
 
 # Options
 
-In the top of the left panel, select the source format and the format to convert to, respectively. The coordinates formats available are:
+In the top of the left panel, select the source format and the format to convert to, respectively. The coordinate formats available are:
 - Decimal degrees
 - Degrees, minutes, and seconds (DMS)
 - UTM
@@ -28,7 +28,7 @@ You can open from file the coordinates to convert. The file must contain only lo
 
 ## From clipboard
 
-Copy the coordinates from another application (e.g. Microsoft Excel). Then you can paste the coordinates using the `Paste` button or the shortcut `Ctrl + V` on the left text editor.
+Copy the coordinates from another application (_e.g._ Microsoft Excel). Then you can paste the coordinates using the `Paste` button or the shortcut `Ctrl + V` on the left text editor.
 
 After the coordinates are loaded, coordinates are striped from symbols, and the format is guessed automatically.
 
