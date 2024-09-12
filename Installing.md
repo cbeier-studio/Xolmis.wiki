@@ -58,6 +58,7 @@ Dependencies needed to build the Xolmis from source.
 - [**SDF**](https://wiki.freepascal.org/SDF): `SDFLaz` 0.1.1
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
 - [**LazDBExport**](https://wiki.freepascal.org/lazdbexport): `lazdbexport` 1.0
+- [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9
 
 ### Online Package Manager
 
@@ -65,7 +66,7 @@ Dependencies needed to build the Xolmis from source.
 - [**IBX**](http://www.mwasoftware.co.uk/ibx): `ibcontrols` 2.5.0.9999, `dclibx` 2.5.0.9999
 - [**DCPCrypt**](https://wiki.lazarus.freepascal.org/DCPcrypt): `dcpcrypt` 2.0.4.2
 - [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
-- [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4
+- [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4+, `lazmapviewer_bgra` 0.2.4+
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7+
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
