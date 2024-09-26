@@ -58,7 +58,9 @@ Dependencies needed to build the Xolmis from source.
 - [**SDF**](https://wiki.freepascal.org/SDF): `SDFLaz` 0.1.1
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
 - [**LazDBExport**](https://wiki.freepascal.org/lazdbexport): `lazdbexport` 1.0
+- [**Printer4Lazarus**](https://wiki.freepascal.org/Using_the_printer): `Printer4Lazarus` 0.5
 - [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9
+- [**MemDataSet**](https://wiki.freepascal.org/TMemDataset): `MemDSLaz` 2.1
 
 ### Online Package Manager
 
@@ -84,5 +86,5 @@ Dependencies needed to build the Xolmis from source.
 
 ### Other packages
 
-- [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; needs to be downloaded from Lazarus Code and Component Repository and installed manually.
+- [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
 
