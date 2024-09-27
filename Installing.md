@@ -76,7 +76,6 @@ Dependencies needed to build the Xolmis from source.
 - [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls) (fork): `atflatcontrols_package` 2.1
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
-- [**RX**](https://wiki.freepascal.org/RXfpc): `rxnew` 3.4.1.234
 - [**Delphi GDI+ Library**](https://github.com/jackdp/GDIPlus-Library-for-Delphi-and-Lazarus): `LazGDIPlus` 1.2 **Windows only**
 - [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**
 
