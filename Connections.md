@@ -2,12 +2,11 @@ The Xolmis app works with SQLite database files. Each database file is an indepe
 
 # Managing connections
 
-![Manage connections dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/e9778c7b-3a63-4b88-acde-148ec907b058)
-
+![Manage connections dialog](https://github.com/user-attachments/assets/d95d846a-1d87-4e08-9f3c-79997bbf08ca)
 
 ## Creating a new connection
 
-![Edit connection dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/de2ac6be-4bf7-449b-bd15-cad7210a7b1f)
+![Edit connection dialog](https://github.com/user-attachments/assets/63fd01b8-c738-4e9b-b2ee-6c882474b8f1)
 
 To create a connection, click on the plus icon, which will open the Edit connection dialog. Fill the fields according to the list below:
 
@@ -33,9 +32,9 @@ Select the connection that you want to delete in the list and click on the trash
 
 When the Xolmis app starts, it shows the Connection dialog. Select a connection from the list and inform your username and password for the selected connection.
 
-![Connection dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/30376d9e-162d-4117-b71c-97a354cc7c3c)
+![Connection dialog](https://github.com/user-attachments/assets/8289112d-025a-4bc4-bbd7-fbb810464dcc)
 
 > [!TIP]
-> If you have only one connection or connects often to the same connection, you can activate to save the last connection used in Settings. The same goes for the username.
+> If you frequently connect to the same database or only have one connection, you can enable the option to save the last used connection in the Settings. This also applies to the username.
 
 While running the Xolmis app, you can connect to another database file just clicking on **File → Connect to database**. It will close the current connection and open the selected one.
