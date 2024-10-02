@@ -25,6 +25,8 @@ Clone the Xolmis repository or download its source code.
 - **bin**: DLL libraries needed by Xolmis.
 - **components**: Custom components needed by Xolmis.
 - **languages**: Files to translate Xolmis UI.
+- **reports**: Report templates.
+- **resources**: Other files needed.
 - **source**: Source files of Xolmis.
   - **dialogs**: All kinds of custom dialogs.
   - **edit_dialogs**: Dialogs for record editing.
