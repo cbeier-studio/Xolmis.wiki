@@ -1,3 +1,5 @@
+# Xolmis Mobile
+
 Xolmis have a mobile companion, the Xolmis Mobile app. It enables the collection of data in the field and its exportation in the form of text files, either in CSV or JSON format. Here is how to import these files in JSON format.
 
 Begin by opening the import wizard located in the main menu: **File > Import > Xolmis mobile**. The dialog that opens should appear as shown below.
