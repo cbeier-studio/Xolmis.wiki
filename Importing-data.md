@@ -1,3 +1,9 @@
+There are various methods to import files into Xolmis, which vary based on the file's origin and format. Each option is outlined below.
+
+# Import wizard
+
+Working on it!
+
 # Xolmis Mobile
 
 Xolmis have a mobile companion, the Xolmis Mobile app. It enables the collection of data in the field and its exportation in the form of text files, either in CSV or JSON format. Here is how to import these files in JSON format.
@@ -29,6 +35,10 @@ To import banding data in CSV format, select the menu option **File > Import > B
 ![Import banding data dialog](https://github.com/user-attachments/assets/85af73b4-24f7-476c-9922-94704e51487e)
 
 There are three types of banding data available for import. You must select at least one file to initiate the import, but you have the option to select all three. Once the import begins, the dialog will display the progress and results of the process.
+
+# Nests data
+
+Working on it!
 
 # Geographical coordinates
 
