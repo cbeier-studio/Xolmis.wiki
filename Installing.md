@@ -74,8 +74,9 @@ Dependencies needed to build the Xolmis from source.
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7+
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
-- [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16
+- [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16, `laz_fpspreadsheet_dataset` 1.16
 - [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls) (fork): `atflatcontrols_package` 2.1
+- **DragDrop**: `DragDropLazarus` 5.2 
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
 - [**Delphi GDI+ Library**](https://github.com/jackdp/GDIPlus-Library-for-Delphi-and-Lazarus): `LazGDIPlus` 1.2 **Windows only**
@@ -83,7 +84,7 @@ Dependencies needed to build the Xolmis from source.
 
 ### Custom packages
 
-- **CBS**: `cbs_pack` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
+- **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
 
 ### Other packages
 
