@@ -67,7 +67,7 @@ Dependencies needed to build the Xolmis from source.
 ### Online Package Manager
 
 - [**HtmlViewer**](https://github.com/BerndGabriel/HtmlViewer): `FrameViewer09` 11.8
-- [**IBX**](http://www.mwasoftware.co.uk/ibx): `ibcontrols` 2.5.0.9999, `dclibx` 2.5.0.9999
+- [**Dynamic Database Controls**](https://github.com/MWASoftware/ibcontrols): `ibcontrols` 1.0.1
 - [**DCPCrypt**](https://wiki.lazarus.freepascal.org/DCPcrypt): `dcpcrypt` 2.0.4.2
 - [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 - [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4+, `lazmapviewer_bgra` 0.2.4+
