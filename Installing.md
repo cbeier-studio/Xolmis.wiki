@@ -37,7 +37,7 @@ Clone the Xolmis repository or download its source code.
 
 You need to have installed on your computer:
 
-- [Lazarus](https://www.lazarus-ide.org/) 3.0+ (older versions will probably fail).
+- [Lazarus](https://www.lazarus-ide.org/) 4.0+ (older versions will probably fail).
 - [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus).
 
 ### Database libraries
