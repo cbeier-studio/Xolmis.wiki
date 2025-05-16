@@ -28,9 +28,13 @@ Clone the Xolmis repository or download its source code.
 - **reports**: Report templates.
 - **resources**: Other files needed.
 - **source**: Source files of Xolmis.
+  - **data**: Database related libraries.
+  - **data_modules**: All data module units.
   - **dialogs**: All kinds of custom dialogs.
   - **edit_dialogs**: Dialogs for record editing.
-  - **types**: Library files with methods and variables used throughout Xolmis source.
+  - **models**: ORM classes.
+  - **screens**: Main forms.
+  - **utils**: Other libraries.
 - **source_docs**: Source documentation files.
 
 ## Requirements
@@ -61,7 +65,7 @@ Dependencies needed to build the Xolmis from source.
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
 - [**LazDBExport**](https://wiki.freepascal.org/lazdbexport): `lazdbexport` 1.0
 - [**Printer4Lazarus**](https://wiki.freepascal.org/Using_the_printer): `Printer4Lazarus` 0.5
-- [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9
+- [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9, `lr_DialogDesign` 0.3.1
 - [**MemDataSet**](https://wiki.freepascal.org/TMemDataset): `MemDSLaz` 2.1
 
 ### Online Package Manager
