@@ -10,15 +10,13 @@ Xolmis have a mobile companion, the [Xolmis Mobile](https://github.com/cbeier-st
 
 Begin by opening the import wizard located in the main menu: **File > Import > Xolmis mobile**. The dialog that opens should appear as shown below.
 
-![Import Xolmis mobile](https://github.com/user-attachments/assets/ba62eaef-2782-449f-b0ee-ddc8beaf3a14)
+![Import Xolmis Mobile](https://github.com/user-attachments/assets/98b7ee03-b9c1-4b1d-8e5e-e4a626df4228)
 
-Choose a file in the source file field. The file will be accessed and its content type displayed. If the content is an inventory, the specific inventory type will also be shown.
+Choose a file in the source file field. The file will be accessed, and the dialog will display if it is OK or not. Click the **Next** button to proceed.
 
-Choose the observer who gathered the data in the file. If the inventory type is a MacKinnon list, provide the sequential number of the list.
+The records of the file to be imported will be listed. The user can uncheck the records that do not want to import. If possible, some info will be filled automatically. The observer and locality columns are required. The record column corresponds to the database record for each file record. Click the **Next** button to proceed with the import. File records without corresponding database record will be inserted, otherwise they will be updated.
 
-If the file contains inventory or nest data, it will prompt for a survey or nest, respectively. Should the survey or nest already exist in the database, locate and select it in the appropriate field. Otherwise, create a new entry by clicking the respective button, which will open a dialog to add a new record. If you select an existing record, click the **Next** button to proceed. If you have created a new record, it will advance to the next step once you save it.
-
-![Import inventory data](https://github.com/user-attachments/assets/4a1a92d7-96a2-4051-b670-20a651655896)
+![Import inventory data](https://github.com/user-attachments/assets/cdce3944-4a3b-44ba-8920-210e5f15bad4)
 
 The importation process will then commence and display its progress in the dialog. You can halt the importation at any time by clicking the **Cancel** button located at the bottom of the dialog.
 
