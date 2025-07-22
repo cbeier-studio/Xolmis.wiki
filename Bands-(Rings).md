@@ -20,4 +20,4 @@ The band history dialog displays the transactions for a specific band, which inc
 
 The display indicates the quantity of bands you possess for each size, as well as the average number of bands utilized per day of banding and the highest number used in a single day. These figures help predict when to reorder bands, highlighting the row in yellow, or indicate when all bands of a particular size have been used, by turning the row red.
 
-Right-click on the list to access the popup menu. Choose the `Refresh` option or press the `F5` key to update the values. Selecting `Export CSV` will save the list as a CSV (Comma-Separated Values) file.
+Right-click on the list to access the popup menu. Choose the `Refresh` option or press the `F5` key to update the values. Selecting `Export CSV` will save the list as a CSV (Comma-Separated Values) file. The `Print` option will generate a report that can be printed or saved as PDF.
