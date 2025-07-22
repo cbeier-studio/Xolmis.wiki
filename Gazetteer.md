@@ -11,6 +11,8 @@ The toponyms follow a hierarchy, defined by the type of toponym and the parent s
 
 # Description of fields
 
+![Edit dialog for Gazetteer](https://github.com/user-attachments/assets/d8cd642f-5eac-48ac-a95f-e3279bad15d0)
+
 | Field | Description |
 | --- | --- |
 | Name | Site name |
