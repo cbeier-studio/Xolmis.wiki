@@ -1,11 +1,11 @@
-Xolmis have a tool to convert geographical coordinates (only WGS84). It is accessible in the top menu **Geo** → **Converter**. It will open in a new tab.
+Xolmis have a tool to convert geographical coordinates (only WGS84). It is accessible in the top menu **Geo** → **Coordinates converter**. It will open in a new tab.
 
 > [!Important]
 > The coordinates need to be informed in the following order and separated by `;` (semicolon): `longitude`; `latitude`.
 >
 > Inserting the coordinates in the wrong order will lead to incorrect converted coordinates.
 
-![Coordinates converter](https://github.com/cbeier-studio/Xolmis/assets/109050697/9e6e3f16-a8e7-4910-8f9f-3a50c64f99d0)
+![Coordinates converter](https://github.com/cbeier-studio/Xolmis/assets/109050697/7122f9d2-b89d-4d4f-8ad7-f1dc3c76dd96)
 
 # Options
 
@@ -32,6 +32,10 @@ Copy the coordinates from another application (_e.g._ Microsoft Excel). Then you
 
 After the coordinates are loaded, coordinates are striped from symbols, and the format is guessed automatically.
 
+## Swap values
+
+The longitude and latitude separated by semicolon, must respect this sequence. But in case the values are presented as latitude and longitude, you can click the `Swap values` button to swap latitude and longitude values.
+
 # Convert coordinates
 
 If everything is correct, just click the `Convert` button. The converted coordinates will appear in the right text editor.
@@ -48,9 +52,9 @@ You can save the converted coordinates to a CSV file. Just click the `Save` butt
 
 Click the `Copy` button to copy all converted coordinates to clipboard, then paste them where you want, even other applications.
 
-## Add to Geo Editor
+## Add to GeoAssist
 
-This option will add the converted coordinates to the Geo Editor and will be available to use within Xolmis.
+This option will add the converted coordinates to the GeoAssist and will be available to use within Xolmis.
 
 # Reset the converter
 
