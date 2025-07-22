@@ -8,6 +8,6 @@ Select the file format to which you want to export on the left panel.
 
 If the selected format has options, you could click the Options buttons to configure it. Here are the CSV options dialog:
 
-![CSV options dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/2c263176-8fdc-4691-9a2b-e669942978d7)
+![CSV options dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/9bbe487e-bc84-4bbf-9d8f-15faa3031b75)
 
 Then select the columns that you want to export. When all is ready, click on the Export button. It will prompt for a filename and save the file using the defined settings.
