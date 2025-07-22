@@ -79,7 +79,7 @@ Dependencies needed to build the Xolmis from source.
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7+
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
 - [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16, `laz_fpspreadsheet_dataset` 1.16
-- [**ATFlatControls**](https://github.com/cbeier-studio/ATFlatControls) (fork): `atflatcontrols_package` 2.1
+- [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls): `atflatcontrols_package` 2.1
 - **DragDrop**: `DragDropLazarus` 5.2 
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
