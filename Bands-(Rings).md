@@ -2,9 +2,27 @@ The bands (or bird rings) are a method to identify individual birds. Each band i
 
 > We have plans to include other banding systems, thus we need contributors familiarized with these systems. Contact us if you are interested in contributing.
 
+# Description of fields
+
+| Field | Description |
+| --- | --- |
+| Size | Size of the band in CEMAVE standard (Brazil) |
+| Number | Unique number for the band |
+| Prefix | Additional prefix of the band |
+| Suffix | Additional suffix of the band |
+| Type | Type of band |
+| Color | Color of the band |
+| Status | Status or fate of the band |
+| Reported | Check if the band fate was already reported |
+| Source | How the band was obtained or retrieved |
+| Supplier | The supplier of the band |
+| Carrier | Person who is/was with the band |
+| Project | If the band is linked to a specific project |
+| Notes | Any other info about the band |
+
 # New batch
 
-![New batch of bands dialog](https://github.com/cbeier-studio/Xolmis/assets/109050697/8798a853-3ff3-4fbf-9d15-6966ed0994bf)
+![New batch of bands dialog](https://github.com/user-attachments/assets/c3c0edcf-d0d4-4722-ac94-8aba9ad68c93)
 
 This dialog allows you to add bands in batches that share common data such as size, type, source, etc. Every number from the Start number to the Final number will be added as an individual band record.
 
