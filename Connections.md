@@ -1,10 +1,24 @@
-The Xolmis app works with SQLite database files. Each database file is an independent set of data and the user may have multiple databases, which we call connections. But, currently, only one connection can be opened at a time.
+Xolmis works with [SQLite](https://sqlite.org) database files. Each database file is an independent set of data and the user may have multiple databases, which we call connections. Only one connection can be opened at a time.
 
 # Managing connections
 
 ![Manage connections dialog](https://github.com/user-attachments/assets/d95d846a-1d87-4e08-9f3c-79997bbf08ca)
 
-## Creating a new connection
+## Creating a new database
+
+![New database dialog](https://github.com/user-attachments/assets/5a986fb3-b668-4b86-8a91-7e335b0fa2dd)
+
+To create a new database file and connection, click the plus icon and select **New database**, which will open a dialog. Click on the folder icon of the Database file field to inform the filename for the new database. Give a Connection name to the database. Optionally, the author and the description of the database can be informed as well. Click the **Create database** button to create the database file and proceed to the next step.
+
+![Set admin password](https://github.com/user-attachments/assets/67d9f404-7c12-4431-8639-352019a6c0e0)
+
+All databases have an admin user. Set the Admin user password for the new database. Click the **Apply** button to save the password and proceed to the next step.
+
+![Create first user](https://github.com/user-attachments/assets/f8fb2d3d-9c25-4e79-891c-ee5516c80de5)
+
+It is not recommended to use the Admin user for regular work on Xolmis. A standard user needs to be created, informing a username and password. Click the **Create user** button to finish the database creation process.
+
+## Adding connection for an existing database
 
 ![Edit connection dialog](https://github.com/user-attachments/assets/63fd01b8-c738-4e9b-b2ee-6c882474b8f1)
 
