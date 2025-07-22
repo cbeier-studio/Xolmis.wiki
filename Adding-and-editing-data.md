@@ -6,7 +6,7 @@ To insert a new record, click on the purple circle with a **plus sign** (+) at t
 
 # Editing an existing record
 
-Clicking the **pencil** icon at the top left of the data grid will open a dialog containing the selected record's data. Modify the desired fields and click the **Save** button to apply the changes. Alternatively, select a cell in the data grid and click it again to enter edit mode. To save the modifications, simply click on another cell or control.
+Clicking the **pencil** icon at the top left of the data grid will open a dialog containing the selected record's data. Modify the desired fields and click the **Save** button to apply the changes.
 
 # Field editors
 
@@ -26,15 +26,15 @@ The result list when finding a taxon shows the scientific and vernacular names.
 
 The calendar dialog features a calendar control that allows you to navigate through days, months, and years. It also includes a calculator, where you can choose whether to add or subtract, and specify the number of days, months, and/or years to adjust the date by.
 
-## Coordinates editor
+## GeoAssist
 
-The coordinates editor is presented in a dialog box with two tabs: Convert and Imported.
+The GeoAssist is presented in a dialog box with two tabs: Convert and Imported.
 
 The Convert tab enables you to enter coordinates in the degrees, minutes, and seconds format (DMS) and convert them to decimal degrees. To use the converted coordinate, simply click the **Apply** button.
 
 ![Coordinates dialog - Convert](https://github.com/user-attachments/assets/416a3b22-3229-47e3-b846-738fd38a7f2a)
 
-The Imported tab displays a list of coordinates that have been imported from files or converted. To use a specific coordinate, select it and click the **Apply** button.
+The Imported tab displays a list of coordinates that have been imported from files or were converted using the [Coordinates converter](Coordinates-converter). To use a specific coordinate, select it and click the **Apply** button.
 
 ![Coordinates dialog - Imported](https://github.com/user-attachments/assets/d187a084-9f2d-4caa-9ea4-c9b5c6dc22cd)
 
