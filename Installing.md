@@ -1,21 +1,3 @@
-# Using an installer
-
-## Windows
-
-1. Download the installer from the Releases page.
-2. Run the installer and follow the instructions shown.
-3. Before running Xolmis, see First steps.
-
-## Linux
-
-> [!NOTE]
-> Not yet available. 
-
-## MacOS
-
-> [!NOTE]
-> Not yet available. 
-
 # Building from source
 
 Clone the Xolmis repository or download its source code.
