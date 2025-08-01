@@ -24,6 +24,7 @@ Clone the Xolmis repository or download its source code.
 
 - **bin**: DLL libraries needed by Xolmis.
 - **components**: Custom components needed by Xolmis.
+- **docs**: Documentation source files.
 - **languages**: Files to translate Xolmis UI.
 - **reports**: Report templates.
 - **resources**: Other files needed.
@@ -43,6 +44,11 @@ You need to have installed on your computer:
 
 - [Lazarus](https://www.lazarus-ide.org/) 4.0+ (older versions will probably fail).
 - [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus).
+
+To generate the documentation, you will need also:
+
+- [MkDocs](https://mkdocs.org/) (needs Python and pip installed)
+- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (needs Python and pip installed)
 
 ### Database libraries
 
@@ -83,7 +89,6 @@ Dependencies needed to build the Xolmis from source.
 - **DragDrop**: `DragDropLazarus` 5.2 
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
-- [**Delphi GDI+ Library**](https://github.com/jackdp/GDIPlus-Library-for-Delphi-and-Lazarus): `LazGDIPlus` 1.2 **Windows only**
 - [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**
 
 ### Custom packages
