@@ -1,24 +1,32 @@
+> [!WARNING]
+> This page is under review and may contain incorrect information.
+
 The Xolmis Desktop application is designed for clarity, maintainability, and extensibility. Built using Free Pascal and the Lazarus IDE, the codebase is modular by design, allowing researchers and developers to easily add features or fix bugs without breaking unrelated functionality.
 
 # Folder structure
 
 The top-level folder structure includes:
 
-- **bin**: DLL libraries needed by Xolmis.
-- **components**: Custom components needed by Xolmis.
-- **docs**: User guide source files.
-- **languages**: Files to translate Xolmis UI.
-- **reports**: Report templates.
-- **resources**: Other files needed.
+- **bin**: Dynamic link libraries (DLLs) used at runtime.
+- **components**: Custom Lazarus components developed or adapted for Xolmis.
+- **docs**: Source files for generating the user guide and manuals.
+- **languages**: Internationalization files — translation resources for UI.
+- **reports**: Report templates for exporting structured summaries or statistics.
+- **resources**: Miscellaneous supporting files such as icons, sounds, and config snippets.
 - **source**: Source files of Xolmis.
-  - **data**: Database related libraries.
-  - **data_modules**: All data module units.
-  - **dialogs**: All kinds of custom dialogs.
-  - **edit_dialogs**: Dialogs for record editing.
-  - **models**: ORM classes.
-  - **screens**: Main forms.
-  - **utils**: Other libraries.
-- **source_docs**: Source documentation files.
+- **source_docs**: FPDoc-compatible documentation for internal units.
+
+## Main Source Folder
+
+All core logic and GUI functionality resides inside the `/source` folder, segmented into specific technical domains:
+
+- **data**: Database schemas, SQL helpers, and persistent storage logic.
+- **data modules**: All data module units.
+- **dialogs**: Generic and custom dialog units for auxiliary tasks (e.g., confirmation, selection).
+- **edit_dialogs**: Dialogs specifically designed for creating and editing records.
+- **models**: ORM-style classes representing database entities and encapsulating business logic.
+- **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
+- **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
 
 The Lazarus `.lpi` and `.lpr` project files reside in the root directory, referencing necessary units for compilation.
 
