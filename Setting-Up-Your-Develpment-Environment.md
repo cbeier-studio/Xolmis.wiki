@@ -58,21 +58,3 @@ Dependencies needed to build the Xolmis from source.
 ## Other packages
 
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
-
-# Folder structure
-
-- **bin**: DLL libraries needed by Xolmis.
-- **components**: Custom components needed by Xolmis.
-- **docs**: Documentation source files.
-- **languages**: Files to translate Xolmis UI.
-- **reports**: Report templates.
-- **resources**: Other files needed.
-- **source**: Source files of Xolmis.
-  - **data**: Database related libraries.
-  - **data_modules**: All data module units.
-  - **dialogs**: All kinds of custom dialogs.
-  - **edit_dialogs**: Dialogs for record editing.
-  - **models**: ORM classes.
-  - **screens**: Main forms.
-  - **utils**: Other libraries.
-- **source_docs**: Source documentation files.
