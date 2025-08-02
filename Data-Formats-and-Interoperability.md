@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is under review and may contain incorrect information.
+
 Xolmis Desktop is designed to manage and exchange ornithological data in ways that are efficient, consistent, and interoperable with broader scientific ecosystems. The application supports multiple file formats tailored to fieldwork, data analysis, institutional compliance, and integration with biodiversity repositories.
 
 This page details the supported formats, their use cases, internal structures, and plans for future integrations.
