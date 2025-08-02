@@ -20,12 +20,12 @@ Whether you're planning to contribute code, report issues, suggest enhancements,
 
 Click on a section below to get started:
 
-- Project Overview
-- Setting Up Your Development Environment
-- Code Structure and Modules
-- Style Guide and Code Review
+- [Project Overview](https://github.com/cbeier-studio/Xolmis/wiki/Project-Overview)
+- [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Develpment-Environment)
+- [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
+- [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
 - FPDoc and Technical Documentation
-- How to Contribute
+- [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
 - Cross-Platform Compilation
 - Roadmap and Future Plans
 - Data Formats and Interoperability
