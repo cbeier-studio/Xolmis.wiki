@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is under review and may contain incorrect information.
+
 We’re thrilled you’re here! Whether you're fixing a bug, writing documentation, suggesting new features, or simply exploring the Xolmis project — your input is valuable and appreciated.
 
 This guide outlines how to get involved, from your first steps to becoming an active contributor.
