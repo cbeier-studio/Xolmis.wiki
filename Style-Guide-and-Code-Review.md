@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is under review and may contain incorrect information.
+
 This page defines the conventions and best practices for writing and reviewing code in the Xolmis project. By sticking to these standards, we ensure clarity, maintainability, and smoother collaboration between contributors.
 
 # Code Formatting Conventions
