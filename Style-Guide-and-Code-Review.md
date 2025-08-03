@@ -11,9 +11,9 @@ Consistent formatting makes the codebase easier to read and navigate.
 
 - **PascalCase** for class names and method names
 
-> Example: `TObservationRecord`, `CalculateTaxonScore`
+> Example: `TSighting`, `CalculateTaxonScore`
 
-- **camelCase** for local variables and parameters
+- **camelCase** for local variables, parameters, and resource strings
 
 > Example: `speciesCount`, `recordList`
 
@@ -25,26 +25,45 @@ Consistent formatting makes the codebase easier to read and navigate.
 
 - Use **2 spaces** for indentation (no tabs)
 - Always use `begin...end` blocks, even for single-line conditionals
-- Place opening `begin` on the same line as control statement
+- Place `begin` and `else` statements on a new line
 
 ```pascal
 if isValid then
 begin
   SaveRecord(record);
+end
+else
+begin
+  Exit;
 end;
 ```
 
 ## Comments
+
 - Use **inline comments sparingly**—prioritize meaningful function and unit documentation
+
+> Use FPDoc in Lazarus IDE to document the code.
 
 # Naming and Structure Guidelines
 
 ## Unit Organization
 
-- Group related units under meaningful directories (`core`, `ui`, `services`, etc.)
+- Group related units under meaningful directories (`data`, `models`, `utils`, etc.)
+- Use lower case for unit names
 - Prefix unit names with their domain where possible
 
-> Example: `TaxonomyUtils.pas`, `SyncService.pas` 
+Prefix | Domain or Purpose | Subfolder | Example
+--- | --- | --- | ---
+`data_` | Database related units | `/source/data` | `data_consts.pp`
+`udm_` | Data module units | `/source/data modules` | `udm_main.pp`
+`ucfg_` | Settings dialogs | `/source/dialogs` | `ucfg_database.pp`
+`udlg_` | Utilitary dialogs | `/source/dialogs` | `udlg_about.pp`
+`ulst_` | Multiple selection list dialogs | `/source/dialogs` | `ulst_moltlimits.pp`
+`ubatch_` | Batch insert dialogs | `/source/edit_dialogs` | `ubatch_bands.pp`
+`uedt_` | Edit dialogs | `/source/edit_dialogs` | `uedt_capture.pp`
+`models_` | Data model units | `/source/models` | `models_breeding.pp`
+`ufrm_` | Forms that open in tabs | `/source/screens` | `ufrm_customgrid.pp`
+`utils_` | Utilitary units | `/source/utils` | `utils_backup.pp`
 
 ## Function Design
 
@@ -98,7 +117,6 @@ Reviewers should verify:
 # Useful Tools and Practices
 
 - **FPDoc**: Use for generating documentation from source comments
-- **LazLint**: Run periodically to catch style violations
 - **Unit Tests**: Add tests for critical modules and bug fixes
 
 # Final Thoughts
