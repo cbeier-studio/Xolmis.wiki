@@ -28,7 +28,7 @@ All core logic and GUI functionality resides inside the `/source` folder, segmen
 - **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
 - **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
 
-The Lazarus `.lpi` and `.lpr` project files reside in the root directory, referencing necessary units for compilation.
+The Lazarus `.lpi` and `.lpr` project files reside in the `/source` directory, referencing necessary units for compilation.
 
 # Core Concepts
 
@@ -70,6 +70,20 @@ Each module includes:
 - A **form/unit** for user interface interaction
 - Validation routines and mapping helpers
 
+Module models live in the `/source/models` directory:
+
+- `models_record_types.pp`: Ancestor record classes
+- `models_birds.pp`: Classes of bands, individuals, captures, feathers, and sightings
+- `models_botany.pp`: Classes of botanical taxa
+- `models_breeding.pp`: Classes of nests, nest revisions, and eggs
+- `models_entities.pp`: Classes of institutions, people, projects, and permits
+- `models_geo.pp`: Classes of gazetteer and POIs
+- `models_media.pp`: Classes of images, audio recordings, and documents
+- `models_sampling.pp`: Classes of methods, expeditions, surveys, sampling plots, specimens, and related data
+- `models_taxonomy.pp`: Classes of ornithological taxa
+- `models_users.pp`: Classes of users
+- `models_xmobile.pp`: Classes of Xolmis Mobile records
+
 # UI and Form Architecture
 
 The interface follows a consistent layout using native Lazarus components:
@@ -92,7 +106,7 @@ This keeps cross-module logic minimal and ensures easy debugging and scaling.
 
 # Utilities and Helpers
 
-Common functions live in the `/utils` directory:
+Common functions live in the `/source/utils` directory:
 
 - `utils_global.pp`: Global variables, enums and classes
 - `utils_autoupdate.pp`: Xolmis autoupdate methods
@@ -112,6 +126,20 @@ Common functions live in the `/utils` directory:
 - `utils_system.pp`: Operating system routines
 - `utils_themes.pp`: Colors and theming
 - `utils_validations.pp`: Field-level and logical validation utilities
+
+Database related functions live in `/source/data` directory:
+
+- `data_management.pp`: Database creation and upgrade methods
+- `data_types.pp`: Database related classes and enums
+- `data_blobs.pp`: Methods related to BLOB fields
+- `data_columns.pp`: Display name translation and calculated summary of fields
+- `data_consts.pp`: Table and field name constants
+- `data_export.pp`: Routines to export data
+- `data_filters.pp`: Methods related to data filtering
+- `data_getvalue.pp`: Methods to get specific values from database
+- `data_import.pp`: Routines to import data
+- `data_search.pp`: Default SQL query for each table
+- `data_setparam.pp`: Methods to set SQL query parameters
 
 These files are lightweight and reused across modules, promoting DRY principles.
 
