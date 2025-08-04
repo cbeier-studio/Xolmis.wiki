@@ -73,13 +73,15 @@ Each module includes:
 Module models live in the `/source/models` directory:
 
 - `models_record_types.pp`: Ancestor record classes
-- `models_birds.pp`: Classes of bands, individuals, captures, feathers, and sightings
+- `models_bands.pp`: Classes of bands
+- `models_birds.pp`: Classes of individuals, captures, and feathers
 - `models_botany.pp`: Classes of botanical taxa
 - `models_breeding.pp`: Classes of nests, nest revisions, and eggs
 - `models_entities.pp`: Classes of institutions, people, projects, and permits
 - `models_geo.pp`: Classes of gazetteer and POIs
 - `models_media.pp`: Classes of images, audio recordings, and documents
 - `models_sampling.pp`: Classes of methods, expeditions, surveys, sampling plots, specimens, and related data
+- `models_sightings.pp`: Classes of sightings
 - `models_taxonomy.pp`: Classes of ornithological taxa
 - `models_users.pp`: Classes of users
 - `models_xmobile.pp`: Classes of Xolmis Mobile records
@@ -134,6 +136,7 @@ Database related functions live in `/source/data` directory:
 - `data_blobs.pp`: Methods related to BLOB fields
 - `data_columns.pp`: Display name translation and calculated summary of fields
 - `data_consts.pp`: Table and field name constants
+- `data_count.pp`: Record count methods
 - `data_export.pp`: Routines to export data
 - `data_filters.pp`: Methods related to data filtering
 - `data_getvalue.pp`: Methods to get specific values from database
