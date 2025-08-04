@@ -9,7 +9,7 @@ This page details the supported formats, their use cases, internal structures, a
 
 Format | Purpose | Export Targets / Usage
 --- | --- | ---
-`.xol` | Internal format for full record exchange | Sync between desktop and mobile apps
+`.xolmis` | Internal format for full record exchange | Sync between desktop and mobile apps
 `.csv` / `.tsv` | Tabular export of flat data | Spreadsheet tools (Excel, LibreOffice, R)
 `.json` | Structured record trees | Data sync with Xolmis Mobile and external services
 `.xml` | Metadata, technical documentation | FPDoc, interoperability metadata
@@ -35,7 +35,7 @@ Fields are normalized and made consistent across modules to ensure safe transfor
 
 Xolmis Desktop and Xolmis Mobile exchange data via:
 
-- `.xol` files: compressed JSON bundles using internal schemas
+- `.xolmis` files: compressed JSON bundles using internal schemas
 - Field mappings: aligned taxonomic and geospatial references
 - Conflict resolution: implemented via timestamps and record flags
 
@@ -94,7 +94,7 @@ Upcoming features include:
 - Direct submission to GBIF or SiBBr via API
 - RDF and linked data support for semantic web compatibility
 - Import routines for Darwin Core Archive (DwC-A) packages
-- Versioned `.xol` bundles with checksums and signatures
+- Versioned `.xolmis` bundles with checksums and signatures
 
 # Developer References
 
