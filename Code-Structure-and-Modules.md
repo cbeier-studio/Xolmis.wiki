@@ -5,7 +5,7 @@ The Xolmis Desktop application is designed for clarity, maintainability, and ext
 
 # Folder structure
 
-The top-level folder structure includes:
+## Top-level Folder Structure
 
 - **bin**: Dynamic link libraries (DLLs) used at runtime.
 - **components**: Custom Lazarus components developed or adapted for Xolmis.
@@ -42,21 +42,33 @@ The Xolmis codebase adheres to several important architectural ideas:
 
 Here’s a snapshot of several key domain modules and their structure:
 
-Module Name | Purpose | File Prefix
---- | --- | ---
-SpecimenModule | Manage individual specimen records | `modSpecimen_`
-FeatherModule | Handle feather samples and traits | `modFeather_`
-NestModule | Track nesting data and related entries | `modNest_`
-PermitModule | Store legal and institutional permit info | `modPermit_`
-GazetteerModule | Manage geospatial locality data | `modGazetteer_`
-MediaModule | Associate photos, sound, and notes | `modMedia_`
+Module Name | Purpose
+--- | ---
+Gazetteer | Manage toponyms data
+Sampling plots | Manage sampling plots or net stations and permanent nets data
+Institutions | Store institutions data
+Researchers | Store people data
+Projects | Manage projects data, goals, chronogram, budgets, and expenses
+Permits | Store legal and institutional permit info
+Taxa | Store the ornithological taxonomy (read only)
+Botanical taxa | Manage the botanical taxonomy
+Methods | Store sampling methods info
+Expeditions | Store fieldwork expeditions info
+Surveys | Manage surveys, mist nets, weather log, and vegetation data
+Sightings | Manage bird sightings data
+Specimens | Manage collected samples data
+Bands | Manage the bird bands stock (CEMAVE/Brazil)
+Individuals | Store individual birds' info
+Captures | Store bird captures and measurements data
+Feathers | Handle feather samples and traits
+Nests | Track nesting data and related entries, including nest revisions and eggs
+Media | Associate photos, sound, and documents
 
 Each module includes:
 
-- A **data controller** class (`T[Entity]Manager`)
+- A **data controller** class (`T[Entity]`)
 - A **form/unit** for user interface interaction
 - Validation routines and mapping helpers
-- Table schema definitions stored in `/db`
 
 # UI and Form Architecture
 
@@ -74,7 +86,7 @@ Modules communicate through:
 
 - Centralized data bus for shared records (such as user identity, project config)
 - Schema definitions used across forms and exporters
-- Utility methods and enums accessible via `utils/Constants.pas` and `utils/Converters.pas`
+- Utility methods and enums accessible via `models/model_*.pp`
 
 This keeps cross-module logic minimal and ensures easy debugging and scaling.
 
@@ -82,10 +94,24 @@ This keeps cross-module logic minimal and ensures easy debugging and scaling.
 
 Common functions live in the `/utils` directory:
 
-- `DateUtils.pas`: Parsing and formatting regional date/time formats
-- `Validation.pas`: Field-level and logical validation utilities
-- `Converters.pas`: Export-compatible format converters
-- `Constants.pas`: Enum mappings and internal identifiers
+- `utils_global.pp`: Global variables, enums and classes
+- `utils_autoupdate.pp`: Xolmis autoupdate methods
+- `utils_backup.pp`: Backup and restore routines
+- `utils_conversions.pp`: Functions to convert strings, date and time, numerals etc.
+- `utils_debug.pp`: Utilities to debug Xolmis
+- `utils_dialogs.pp`: Methods to call many types of dialogs
+- `utils_editdialogs.pp`: Methods to call edit dialogs
+- `utils_finddialogs.pp`: Methods to call find dialogs
+- `utils_fullnames.pp`: Functions to create full names for many types of records
+- `utils_gis.pp`: Utilities for geographical coordinates, mostly conversions
+- `utils_graphics.pp`: Utilities for graphical user interface
+- `utils_locale.pp`: Library of resource strings that can be translated
+- `utils_math.pp`: Mathematical and statistical methods
+- `utils_permissions.pp`: Deal with user permissions
+- `utils_print.pp`: Utilities for printing
+- `utils_system.pp`: Operating system routines
+- `utils_themes.pp`: Colors and theming
+- `utils_validations.pp`: Field-level and logical validation utilities
 
 These files are lightweight and reused across modules, promoting DRY principles.
 
