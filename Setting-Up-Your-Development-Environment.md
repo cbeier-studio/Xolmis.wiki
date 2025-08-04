@@ -2,13 +2,19 @@
 
 You need to have installed on your computer:
 
-- [Lazarus](https://www.lazarus-ide.org/) 4.0+ (older versions will probably fail).
-- [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus).
+- [Lazarus](https://www.lazarus-ide.org/) 4.0+ (older versions will probably fail)
+- [Free Pascal](https://www.freepascal.org/) Compiler (FPC) 3.2+ (installed with Lazarus)
 
 To generate the documentation, you will need also:
 
-- [MkDocs](https://mkdocs.org/) (needs Python and pip installed)
-- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (needs Python and pip installed)
+- [FPDoc](https://www.freepascal.org/docs-html/fpdoc/fpdoc.html) (installed with Lazarus)
+- [Python](https://www.python.org/) 3.8+ with [pip](https://pip.pypa.io/en/stable/)
+- [MkDocs](https://mkdocs.org/)
+- [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+
+To translate Xolmis, we recommend installing also:
+
+- [Poedit](https://poedit.net/)
 
 ## Database libraries
 
