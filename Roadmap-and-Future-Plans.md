@@ -14,20 +14,31 @@ Priority | Description
 Bug Fixing | Resolving open issues from early releases
 Performance Optimization | Indexing, caching, and form responsiveness for large datasets
 Validation Logic | Implementing contextual field validation and user feedback mechanisms
-Export Refinement | Improving mappings to Darwin Core and CSV formatting options
+Import Utilities | Implement the Import Wizard for common file types with unknown schemas
 Internationalization | Expanding language packs and translation support
 Navigation Enhancements | Refining menus, icons, and dashboard visibility
 Report System | Adding templated reports and batch printing features
+Taxonomy Unification | Use just Clements Checklist bird taxonomy for compatibility with eBird
 
 # Near-Term Goals (0–6 months)
 
-> [!NOTE]
-> Working on it.
+Feature/Area | Target Benefit
+--- | ---
+Darwin Core and EML Formats Support | Interoperability with other platforms and softwares
+Export to eBird CSV Format | Improve interoperability with eBird platform
+Source of Data and License Notes | Manage data licensing and usage
+Automatic Software Update | Improve users' quality of life
 
 # Mid-Term Goals (6–12 months)
 
 > [!NOTE]
 > Working on it.
+
+Feature/Area | Target Benefit
+--- | ---
+Improve Map Viewer | .
+Improve Media Navigation | .
+Start Page with Dashboard | .
 
 # Long-Term Vision (1 year and beyond)
 
