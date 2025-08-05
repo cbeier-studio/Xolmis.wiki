@@ -25,6 +25,9 @@ The `connections` table is a vital component of the Xolmis system's internal dat
 - `insert_date`: A `DATETIME` field that automatically records the timestamp when the connection record was first created.
 - `update date`: A `DATETIME` field that automatically records the timestamp of the last modification to the connection record.
 
+> [!NOTE]
+> SQLite databases have just a few data types: `NULL`, `TEXT`, `INTEGER`, `REAL`, and `BLOB`. But it accepts other data type names, that we use to Lazarus recognize the correct field types. We also use this data types: `DATE`, `TIME`, `DATETIME`, `CHAR`, `VARCHAR`, and `BOOLEAN`.
+
 ### Indexing
 
 - `idx_connection_name`: A `UNIQUE INDEX` on the `connection_name` column, with `COLLATE NOCASE`. This ensures that connection names are unique regardless of case (e.g., "MyDatabase" and "mydatabase" are considered the same) and provides fast lookups by name.
