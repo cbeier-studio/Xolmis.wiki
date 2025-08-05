@@ -128,6 +128,7 @@ Common functions live in the `/source/utils` directory:
 - `utils_permissions.pp`: Deal with user permissions
 - `utils_print.pp`: Utilities for printing
 - `utils_system.pp`: Operating system routines
+- `utils_taxonomy.pp`: Taxonomy related functions
 - `utils_themes.pp`: Colors and theming
 - `utils_validations.pp`: Field-level and logical validation utilities
 
