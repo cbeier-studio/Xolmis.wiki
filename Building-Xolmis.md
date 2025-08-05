@@ -9,7 +9,7 @@ Make sure you have the following installed before proceeding:
 
 Component | Description
 --- | ---
-Lazarus IDE | Recommended version: ≥ 2.2.0
+Lazarus IDE | Required version: ≥ 4.0
 Free Pascal | Compiler (FPC ≥ 3.2.2)
 FPDoc | For technical documentation
 Python 3.x | For MkDocs user guide documentation
