@@ -13,7 +13,8 @@ Lazarus IDE | Recommended version: ≥ 2.2.0
 Free Pascal | Compiler (FPC ≥ 3.2.2)
 FPDoc | For technical documentation
 Python 3.x | For MkDocs user guide documentation
-MkDocs + Theme | Suggested: mkdocs-material
+MkDocs | For user manual generation
+Material for MkDocs | Theme and plugins for MkDocs
 Git | Version control
 Inno Setup | To build a Windows installer
 
@@ -55,7 +56,6 @@ cd ..
 ```
 
 The rendered website will be in `docs/site/`.
-
 
 ## Step 4: Organize Final Output
 
@@ -110,7 +110,7 @@ You may create a `Makefile` or Python `build.py` to automate the whole process. 
 After running all steps, you should have:
 
 ```
-<p><p>output/
+output/
 ├── bin/
 │   └── xolmis_desktop.exe
 ├── docs/
