@@ -16,6 +16,10 @@ To translate Xolmis, we recommend installing also:
 
 - [Poedit](https://poedit.net/)
 
+To build an installer, you will need:
+
+- [Inno Setup](https://jrsoftware.org/isinfo.php) 6.0+ (for Windows)
+
 ## Database libraries
 
 - [**SQLite**](https://sqlite.org/): `sqlite3.dll` 3.43+; provided in the [`bin`](https://github.com/cbeier-studio/Xolmis/tree/main/bin) folder. 
