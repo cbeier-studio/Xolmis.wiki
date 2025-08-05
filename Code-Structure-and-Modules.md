@@ -16,6 +16,8 @@ The Xolmis Desktop application is designed for clarity, maintainability, and ext
 - **source**: Source files of Xolmis.
 - **source_docs**: FPDoc-compatible documentation for internal units.
 
+The MkDocs configuration file (`mkdocs.yml`) and the Inno Setup script (`xolmis-setup.iss`) are in the root directory.
+
 ## Main Source Folder
 
 All core logic and GUI functionality resides inside the `/source` folder, segmented into specific technical domains:
