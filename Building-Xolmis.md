@@ -15,6 +15,7 @@ FPDoc | For technical documentation
 Python 3.x | For MkDocs user guide documentation
 MkDocs + Theme | Suggested: mkdocs-material
 Git | Version control
+Inno Setup | To build a Windows installer
 
 # Build Workflow Overview
 
@@ -87,10 +88,9 @@ You can compile Xolmis for:
 
 OS | Lazarus Target
 --- | ---
-Windows | Win64 / Win32 (default)
+Windows | Win64 (default)
 Linux | GTK2 or GTK3
 macOS | Cocoa widgetset
-
 
 Make sure to update project settings (`Project → Project Options → Compiler`) before compiling for other platforms.
 
