@@ -13,7 +13,7 @@ Consistent formatting makes the codebase easier to read and navigate.
 
 > Example: `TSighting`, `CalculateTaxonScore`
 
-- **camelCase** for local variables, parameters, and resource strings
+- **camelCase** for local variables, parameters, component names, and resource strings
 
 > Example: `speciesCount`, `recordList`
 
@@ -70,6 +70,13 @@ Prefix | Domain or Purpose | Subfolder | Example
 - Keep functions **short** and **single-purpose**
 - Avoid deep nesting—refactor logic into helper functions where needed
 - Use descriptive names that reflect behavior
+
+## Naming Components
+
+- Prefix the component name with some lower-case letters that identify the component class, plus a unique descriptive name.
+- Prefer using **camelCase**.
+
+> Example: **pToolbar** (for a `TPanel`), **sbEditRecord** (for a `TSpeedButton`), **qBands** (for a `TSQLQuery`), etc. 
 
 # Error Handling
 
