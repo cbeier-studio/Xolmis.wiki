@@ -32,27 +32,24 @@ This creates an executable (e.g. `xolmis.exe`) in the root or `output/` folder d
 
 ## Step 2: Generate Code Documentation with FPDoc
 
-Run FPDoc to extract inline docs into XML:
+Run FPDoc to generate the Code Documentation in HTML:
 
 ```bash
-fpdoc \
-  --input=source \
-  --package=xolmis_desktop \
-  --descr=source_docs/description.xml \
-  --output=output/fpdoc \
-  --format=html
+cd Xolmis\source_docs
+fpdoc --project=xolmis_fpdoc_project.xml --package=Xolmis --output=html_docs --format=html
 ```
 
-You can change `--format` to `xml` or `latex` depending on your publishing needs.
+> [!NOTE]
+> The `fpdoc` command may not be directly accessible. We recommend adding to the **PATH** environment variable the path to the `fpdoc` program. In Windows, it will probably be in the Lazarus directory subfolder `fpc\3.2.2\bin\x86_64-win64`.
 
 ## Step 3: Generate the User Guide with MkDocs
 
 Go into the `docs/` folder and build the static site:
 
 ```bash
-cd docs
+cd Xolmis
 mkdocs build
-cd ..
+cd docs\site
 ```
 
 The rendered website will be in `docs/site/`.
