@@ -49,10 +49,9 @@ Go into the `docs/` folder and build the static site:
 ```bash
 cd Xolmis
 mkdocs build
-cd docs\site
 ```
 
-The rendered website will be in `docs/site/`.
+The rendered website will be in `site/`.
 
 ## Step 4: Organize Final Output
 
