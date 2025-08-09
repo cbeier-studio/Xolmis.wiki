@@ -5,7 +5,7 @@ Xolmis Desktop uses a local SQLite database with carefully normalized tables and
 
 # System Database Schema Overview
 
-This is an internal database that stores settings and anonymous usage data.
+This is an internal database that stores settings and anonymous usage data. It is in the path `%LOCALAPPDATA%\Xolmis\systemdb.sqlite3` (Windows).
 
 ## `connections` Table
 
@@ -33,6 +33,8 @@ The `connections` table is a vital component of the Xolmis system's internal dat
 - `idx_connection_name`: A `UNIQUE INDEX` on the `connection_name` column, with `COLLATE NOCASE`. This ensures that connection names are unique regardless of case (e.g., "MyDatabase" and "mydatabase" are considered the same) and provides fast lookups by name.
 
 # User Database Schema Overview
+
+Users can create as many databases as they want. Each database has the same schema.
 
 ## Core Entities and Relationships
 
