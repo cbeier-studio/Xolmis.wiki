@@ -7,27 +7,31 @@ This page details the supported formats, their use cases, internal structures, a
 
 # Supported Formats
 
-Format | Purpose | Export Targets / Usage
---- | --- | ---
-`.xolmis` | Internal format for full record exchange | Sync between desktop and mobile apps
-`.csv` / `.tsv` | Tabular export of flat data | Spreadsheet tools (Excel, LibreOffice, R)
-`.json` | Structured record trees | Data sync with Xolmis Mobile and external services
-`.xml` | Metadata, technical documentation | FPDoc, interoperability metadata
-Darwin Core | Standardized biodiversity schema | Repositories like GBIF, SiBBr, or institutional archives
-`.kml` | Geospatial mapping | Google Earth, GIS software
-`.pdf` | Print-friendly exports | Reports, permits, summaries
+Format | Description | Import | Export
+--- | --- | --- | ---
+`.csv` / `.tsv` | Comma- or Tab-Separated Values | Yes | Yes
+`.json` | JavaScript Object Notation; flexible structure for nested data; sync with Xolmis Mobile | Yes | Yes
+`.xml` | Extensible Markup Language; used for structured hierarchical data | Yes | Yes
+`.xlsx` | Microsoft Excel | Yes | Yes
+`.ods` | Open Document Spreadsheet | Yes | Yes
+`.dbf` | dBase Format. Legacy format used in GIS and database systems | Yes | No
+`.kml` / `.kmz` | [Keyhole Markup Language](https://www.ogc.org/standards/kml/); used for geospatial mapping | Yes | Yes
+`.gpx` | [GPS Exchange Format](https://www.topografix.com/gpx.asp); used for waypoints, tracks, and routes | Yes | Yes
+`.geojson` | [GeoJSON](https://geojson.org/); JSON-based format for encoding geographic features | Yes | Yes
+[eBird Record Format](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorRecordFormat) | CSV file used to exchange data with eBird | Yes | Planned
+[Darwin Core](https://dwc.tdwg.org/) | Biodiversity data standard by TDWG; used for species occurrence records | Planned | Planned
+[EML](https://eml.ecoinformatics.org/) | Ecological Metadata Language; metadata standard for ecological datasets | Planned | Planned
+`.pdf` | Portable Document Format; print-friendly exports of reports | No | Yes
 
 # Internal Data Semantics
 
-All exported formats are based on structured entities — such as specimens, sightings, individuals, permits — using formal schemas mapped through Pascal record types and enumerations (`TTableType`, `TXolmisRecord`, etc.).
+All exported formats are based on structured entities — such as specimens, sightings, individuals, permits — using formal schemas mapped through Pascal record types and enumerations (`TXolmisRecord`, `TSighting`, etc.).
 
 Each record includes:
 
 - Unique identifiers (`Id`, `Guid`)
 - Timestamps (`InsertDate`, `UpdateDate`)
 - Flags (`Marked`, `Exported`, `Active`)
-- Taxonomic hierarchy (`TCustomTaxon`)
-- Site hierarchy (`TSiteHierarchy`)
 
 Fields are normalized and made consistent across modules to ensure safe transformation into external formats.
 
@@ -35,7 +39,7 @@ Fields are normalized and made consistent across modules to ensure safe transfor
 
 Xolmis Desktop and Xolmis Mobile exchange data via:
 
-- `.xolmis` files: compressed JSON bundles using internal schemas
+- JSON files: using internal schemas
 - Field mappings: aligned taxonomic and geospatial references
 - Conflict resolution: implemented via timestamps and record flags
 
@@ -45,7 +49,7 @@ This allows users to collect observations offline in the field and later merge t
 
 ## Darwin Core (DwC)
 
-Xolmis exports data using Darwin Core terms for integration with biodiversity databases:
+Xolmis planned to export data using Darwin Core terms for integration with biodiversity databases:
 
 Darwin Core Term | Source Field in Xolmis
 --- | ---
@@ -55,7 +59,7 @@ Darwin Core Term | Source Field in Xolmis
 `occurrenceID` | `Guid`
 `recordedBy` | `UserInserted` / contributor details
 
-Export routines are modular, and mappings are maintained in `utils/converters_dwcore.pas` for future extensibility.
+Export routines are modular, and mappings are maintained in `source/data/data_export.pp` for future extensibility.
 
 ## EML (Ecological Metadata Language)
 
@@ -63,7 +67,7 @@ Planned support for exporting collection metadata in XML format to describe data
 
 # Geospatial Exports
 
-KML exports are generated to visualize sightings, specimens, or expeditions geographically:
+Geospatial exports are generated to visualize sightings, specimens, or captures geographically:
 
 - Uses coordinates (latitude/longitude) stored in records
 - Includes labels (taxon name, date, project)
@@ -79,7 +83,7 @@ Users can export data via:
 - Configuration of delimiters, encoding, and field sets
 - Selection of destination format (`CSV`, `JSON`, `KML`, `DwC`)
 
-Export logic is abstracted in `data/cbs_export.pp` units, promoting reuse and standard compliance.
+Export logic is abstracted in `source/data/data_export.pp` units, promoting reuse and standard compliance.
 
 # Technical Notes
 
@@ -94,12 +98,11 @@ Upcoming features include:
 - Direct submission to GBIF or SiBBr via API
 - RDF and linked data support for semantic web compatibility
 - Import routines for Darwin Core Archive (DwC-A) packages
-- Versioned `.xolmis` bundles with checksums and signatures
 
 # Developer References
 
 To contribute to format logic or interoperability features:
 
-- See `source/data/cbs_export.pp` and `source/data/cbs_import.pp`
+- See `source/data/data_export.pp` and `source/data/data_import.pp`
 - Check record definitions in `source/models` 
 - Follow transformation patterns using centralized mapping helpers
