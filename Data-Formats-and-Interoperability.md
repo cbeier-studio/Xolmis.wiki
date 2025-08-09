@@ -23,17 +23,11 @@ Format | Description | Import | Export
 [EML](https://eml.ecoinformatics.org/) | Ecological Metadata Language; metadata standard for ecological datasets | Planned | Planned
 `.pdf` | Portable Document Format; print-friendly exports of reports | No | Yes
 
-# Internal Data Semantics
+> [!NOTE]
+> When importing, there is no automatic detection of delimiters, encoding or decimal separators. The user needs to configure it manually. User can manually map fields when necessary.
 
-All exported formats are based on structured entities — such as specimens, sightings, individuals, permits — using formal schemas mapped through Pascal record types and enumerations (`TXolmisRecord`, `TSighting`, etc.).
-
-Each record includes:
-
-- Unique identifiers (`Id`, `Guid`)
-- Timestamps (`InsertDate`, `UpdateDate`)
-- Flags (`Marked`, `Exported`, `Active`)
-
-Fields are normalized and made consistent across modules to ensure safe transformation into external formats.
+> [!NOTE]
+> Export options include format and field selection, with previous filtering.
 
 # Sync with Xolmis Mobile
 
@@ -49,13 +43,13 @@ This allows users to collect observations offline in the field and later merge t
 
 ## Darwin Core (DwC)
 
-Xolmis planned to export data using Darwin Core terms for integration with biodiversity databases:
+Xolmis is planned to export data using Darwin Core terms for integration with biodiversity databases:
 
 Darwin Core Term | Source Field in Xolmis
 --- | ---
 `scientificName` | `FormattedName` / `FullName`
 `eventDate` | `InsertDate`
-`locationID` | `SiteHierarchy.MunicipalityId`
+`locationID` | `LocalityId`
 `occurrenceID` | `Guid`
 `recordedBy` | `UserInserted` / contributor details
 
@@ -69,9 +63,9 @@ Planned support for exporting collection metadata in XML format to describe data
 
 Geospatial exports are generated to visualize sightings, specimens, or captures geographically:
 
-- Uses coordinates (latitude/longitude) stored in records
-- Includes labels (taxon name, date, project)
-- Optional grouping by project or expedition
+- Uses coordinates (latitude/longitude) stored in records, in decimal degrees.
+- Includes labels (taxon name, date, project).
+- Optional grouping by project or expedition.
 
 These files can be opened in Google Earth, QGIS, or shared via email for field coordination.
 
@@ -79,30 +73,34 @@ These files can be opened in Google Earth, QGIS, or shared via email for field c
 
 Users can export data via:
 
-- Batch export for multiple records
-- Configuration of delimiters, encoding, and field sets
-- Selection of destination format (`CSV`, `JSON`, `KML`, `DwC`)
+- Batch export for multiple records in one file.
+- Configuration of delimiters, decimal separator, and field sets.
+- Selection of destination format (`CSV`, `JSON`, `KML`, `XML`, etc.).
 
-Export logic is abstracted in `source/data/data_export.pp` units, promoting reuse and standard compliance.
+Export logic is abstracted in `source/data/data_export.pp` unit, promoting reuse and standard compliance.
 
 # Technical Notes
 
-- All exports handle UTF-8 encoding to support multilingual datasets.
-- GUID-based identifiers enable cross-reference and deduplication.
-- Date/time formats follow ISO 8601 for compatibility (`YYYY-MM-DD`).
+- Currently, exports and imports use the system encoding, except eBird Record Format import that uses UTF-8.
+- Date/time formats follow ISO 8601 for compatibility (`YYYY-MM-DD HH:NN`). **In progress**
 
 # Future Integrations
 
 Upcoming features include:
 
-- Direct submission to GBIF or SiBBr via API
-- RDF and linked data support for semantic web compatibility
-- Import routines for Darwin Core Archive (DwC-A) packages
+- eBird Record Format, Darwin Core, and EML import/export will enable integration with other platforms and data portals.
+- Encoding selection on export and automatic detection on import.
+- Automatic detection of delimiter and decimal separator for CSV import.
+- Geographical coordinates conversion on import or export.
+- Batch import of files with same schema.
+- Schema validation of formats like XML and JSON.
+- Import routines for Darwin Core Archive (DwC-A) packages.
+- eBird Checklist Format import/export.
 
 # Developer References
 
 To contribute to format logic or interoperability features:
 
-- See `source/data/data_export.pp` and `source/data/data_import.pp`
-- Check record definitions in `source/models` 
-- Follow transformation patterns using centralized mapping helpers
+- Currently, see `source/data/data_export.pp` and `source/data/data_import.pp`.
+- Check record definitions in `source/models` .
+- Follow transformation patterns using centralized mapping helpers.
