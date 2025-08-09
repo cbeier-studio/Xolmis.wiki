@@ -8,20 +8,20 @@ This page details the supported formats, their use cases, internal structures, a
 # Supported Formats
 
 Format | Description | Import | Export
---- | --- | --- | ---
-`.csv` / `.tsv` | Comma- or Tab-Separated Values | Yes | Yes
-`.json` | JavaScript Object Notation; flexible structure for nested data; sync with Xolmis Mobile | Yes | Yes
-`.xml` | Extensible Markup Language; used for structured hierarchical data | Yes | Yes
-`.xlsx` | Microsoft Excel | Yes | Yes
-`.ods` | Open Document Spreadsheet | Yes | Yes
-`.dbf` | dBase Format. Legacy format used in GIS and database systems | Yes | No
-`.kml` / `.kmz` | [Keyhole Markup Language](https://www.ogc.org/standards/kml/); used for geospatial mapping | Yes | Yes
-`.gpx` | [GPS Exchange Format](https://www.topografix.com/gpx.asp); used for waypoints, tracks, and routes | Yes | Yes
-`.geojson` | [GeoJSON](https://geojson.org/); JSON-based format for encoding geographic features | Yes | Yes
-[eBird Record Format](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorRecordFormat) | CSV file used to exchange data with eBird | Yes | Planned
-[Darwin Core](https://dwc.tdwg.org/) | Biodiversity data standard by TDWG; used for species occurrence records | Planned | Planned
-[EML](https://eml.ecoinformatics.org/) | Ecological Metadata Language; metadata standard for ecological datasets | Planned | Planned
-`.pdf` | Portable Document Format; print-friendly exports of reports | No | Yes
+--- | --- | :---: | :---:
+`.csv` / `.tsv` | Comma- or Tab-Separated Values | ✔️ Yes | ✔️ Yes
+`.json` | JavaScript Object Notation; flexible structure for nested data; sync with Xolmis Mobile | ✔️ Yes | ✔️ Yes
+`.xml` | Extensible Markup Language; used for structured hierarchical data | ✔️ Yes | ✔️ Yes
+`.xlsx` | Microsoft Excel | ✔️ Yes | ✔️ Yes
+`.ods` | Open Document Spreadsheet | ✔️ Yes | ✔️ Yes
+`.dbf` | dBase Format. Legacy format used in GIS and database systems | ✔️ Yes | ❌ No
+`.kml` / `.kmz` | [Keyhole Markup Language](https://www.ogc.org/standards/kml/); used for geospatial mapping | ✔️ Yes | ✔️ Yes
+`.gpx` | [GPS Exchange Format](https://www.topografix.com/gpx.asp); used for waypoints, tracks, and routes | ✔️ Yes | ✔️ Yes
+`.geojson` | [GeoJSON](https://geojson.org/); JSON-based format for encoding geographic features | ✔️ Yes | ✔️ Yes
+[eBird Record Format](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorRecordFormat) | CSV file used to exchange data with eBird | ✔️ Yes | 📝 Planned
+[Darwin Core](https://dwc.tdwg.org/) | Biodiversity data standard by TDWG; used for species occurrence records | 📝 Planned | 📝 Planned
+[EML](https://eml.ecoinformatics.org/) | Ecological Metadata Language; metadata standard for ecological datasets | 📝 Planned | 📝 Planned
+`.pdf` | Portable Document Format; print-friendly exports of reports | ❌ No | ✔️ Yes
 
 > [!NOTE]
 > When importing, there is no automatic detection of delimiters, encoding or decimal separators. The user needs to configure it manually. User can manually map fields when necessary.
