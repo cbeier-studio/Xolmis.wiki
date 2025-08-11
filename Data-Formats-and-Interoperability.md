@@ -11,6 +11,7 @@ Format | Description | Import | Export
 --- | --- | :---: | :---:
 `.csv` / `.tsv` | Comma- or Tab-Separated Values | ✔️ Yes | ✔️ Yes
 `.json` | JavaScript Object Notation; flexible structure for nested data; sync with Xolmis Mobile | ✔️ Yes | ✔️ Yes
+`.ndjson` | Newline Delimited JSON; for batch data processing or streaming | 📝 Planned | 📝 Planned
 `.xml` | Extensible Markup Language; used for structured hierarchical data | ✔️ Yes | ✔️ Yes
 `.xlsx` | Microsoft Excel | ✔️ Yes | ✔️ Yes
 `.ods` | Open Document Spreadsheet | ✔️ Yes | ✔️ Yes
