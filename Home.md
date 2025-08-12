@@ -24,11 +24,12 @@ Click on a section below to get started:
 - [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Develpment-Environment)
 - [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
 - [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
+- [Database Structure](https://github.com/cbeier-studio/Xolmis/wiki/Database-Structure)
 - FPDoc and Technical Documentation
 - [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
-- Cross-Platform Compilation
-- Roadmap and Future Plans
-- Data Formats and Interoperability
+- [Building Xolmis](https://github.com/cbeier-studio/Xolmis/wiki/Building-Xolmis)
+- [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
+- [Data Formats and Interoperability](https://github.com/cbeier-studio/Xolmis/wiki/Data-Formats-and-Interoperability)
 
 # Need Support or Want to Get Involved?
 
