@@ -21,14 +21,13 @@ Xolmis was created to streamline how ornithologists and field researchers handle
 
 Xolmis Desktop and Mobile are developed in **separate repositories** using distinct technologies:
 
-- Mobile: **Dart + Flutter**, optimized for Android devices
+- [Mobile](https://github.com/cbeier-studio/xolmis_mobile): **Dart + Flutter**, optimized for Android devices
 - Desktop: **Free Pascal + Lazarus**, optimized for lightweight workstation environments
 
 They share:
 
 - Data schemas
 - Export/import formats
-- Project goals, taxonomic structures, and tracking logic
 
 The system promotes seamless **data exchange**, allowing users to start work in the field and continue it at the lab.
 
@@ -36,11 +35,13 @@ The system promotes seamless **data exchange**, allowing users to start work in 
 
 The application includes support for a wide array of biological and ecological data tables:
 
-- Specimens, individuals, nests, eggs, feathers
-- Permits, institutions, projects, teams
-- Captures, sightings, net effort, weather conditions
-- Gazetteers, sampling plots, and georeferencing
-- Media (images, audio), documents, vegetation surveys
+- Gazetteers, sampling plots
+- Institutions, researchers, projects, permits
+- Bird taxa, botanical taxa
+- Methods, expeditions, surveys, sightings, specimens
+- Bands, individuals, captures, feathers 
+- Nests, nest revisions, eggs
+- Media (images, audio recordings, documents)
 
 Each table is associated with internal enums and schemas (`TTableType`) mapped to human-readable aliases and formal names.
 
@@ -51,12 +52,16 @@ To promote openness and scientific integration, Xolmis Desktop supports:
 Format | Purpose
 --- | ---
 CSV and TSV | Spreadsheet integration and analysis
-JSON | Sync with Mobile and web connectors
-XML | FPDoc metadata and structure exports
-Darwin Core | Biodiversity repositories and archives
+JSON | Sync with Xolmis Mobile and web connectors
+XML | Structure exports
+XLSX | Microsoft Excel spreadsheets
+ODS | Open Document Spreadsheets
+PDF | Reports ready for printing
 KML | Geospatial visualization in Google Earth
+GPX | GPS Exchange Format
+GeoJSON | Geospatial variant JSON
 
-Future plans include direct export to platforms like eBird and GBIF, and enhanced integration with geographic APIs.
+Future plans include export to eBird Record Format, Darwin Core and Ecological Metadata Language.
 
 # Development Philosophy
 
@@ -71,12 +76,13 @@ The project emphasizes:
 
 Want to dive deeper? Here are some key pages to explore:
 
-- Setting Up Your Development Environment
-- Code Structure and Modules
-- Style Guide and Code Review
+- [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Development-Environment)
+- [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
+- [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
+- [Database Structure](https://github.com/cbeier-studio/Xolmis/wiki/Database-Structure)
 - FPDoc and Technical Documentation
-- Roadmap and Future Plans
-- How to Contribute
+- [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
+- [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
 
 # Acknowledgements
 
