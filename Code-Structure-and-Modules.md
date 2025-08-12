@@ -26,6 +26,7 @@ All core logic and GUI functionality resides inside the `/source` folder, segmen
 - **data modules**: All data module units.
 - **dialogs**: Generic and custom dialog units for auxiliary tasks (e.g., confirmation, selection).
 - **edit_dialogs**: Dialogs specifically designed for creating and editing records.
+- **io**: Import and export libraries.
 - **models**: ORM-style classes representing database entities and encapsulating business logic.
 - **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
 - **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
@@ -79,11 +80,15 @@ Module models live in the `/source/models` directory:
 - `models_birds.pp`: Classes of individuals, captures, and feathers
 - `models_botany.pp`: Classes of botanical taxa
 - `models_breeding.pp`: Classes of nests, nest revisions, and eggs
-- `models_entities.pp`: Classes of institutions, people, projects, and permits
 - `models_geo.pp`: Classes of gazetteer and POIs
+- `models_institutions.pp`: Classes of institutions
 - `models_media.pp`: Classes of images, audio recordings, and documents
+- `models_people.pp`: Classes of researchers
+- `models_permits.pp`: Classes of permits
+- `models_projects.pp`: Classes of projects
 - `models_sampling.pp`: Classes of methods, expeditions, surveys, sampling plots, specimens, and related data
 - `models_sightings.pp`: Classes of sightings
+- `models_specimens.pp`: Classes of specimens
 - `models_taxonomy.pp`: Classes of ornithological taxa
 - `models_users.pp`: Classes of users
 - `models_xmobile.pp`: Classes of Xolmis Mobile records
@@ -140,17 +145,28 @@ Database related functions live in `/source/data` directory:
 - `data_columns.pp`: Display name translation and calculated summary of fields
 - `data_consts.pp`: Table and field name constants
 - `data_count.pp`: Record count methods
-- `data_export.pp`: Routines to export data
 - `data_filters.pp`: Methods related to data filtering
 - `data_getvalue.pp`: Methods to get specific values from database
-- `data_import.pp`: Routines to import data
 - `data_search.pp`: Default SQL query for each table
 - `data_setparam.pp`: Methods to set SQL query parameters
+
+File I/O, import and export functions live in `/source/io` directory:
+
+- `io_core.pp`: Import and export related classes and enums
+- `io_csv.pp`: CSV file import and export classes and routines
+- `io_json.pp`: JSON file import and export classes and routines
+- `io_ods.pp`: ODS file import and export classes and routines
+- `io_xlsx.pp`: XLSX file import and export classes and routines
+- `io_xml.pp`: XML file import and export classes and routines
+- `io_dbf.pp`: DBF file import classes and routines
+- `io_ebird_csv.pp`: eBird Record Format CSV file import and export classes and routines
+- `io_banding_csv.pp`: Banding CSV files import and export classes and routines
+- `io_nesting_csv.pp`: Nesting CSV files import and export classes and routines
 
 These files are lightweight and reused across modules, promoting DRY principles.
 
 # Next Steps for Developers
 
-- **Explore the Modules Directory**: Start with one module — e.g., `modSpecimen_` — to learn the architecture.
+- **Explore the Modules Directory**: Start with one module — e.g., `models_specimens.pp` — to learn the architecture.
 - **Review Shared Schemas**: See how entities are represented consistently across UI, database, and export layers.
 - **Extend a Module**: Try adding a new field or validator to a domain table and observe how changes propagate.
