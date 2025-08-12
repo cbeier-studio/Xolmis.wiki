@@ -18,11 +18,11 @@ cd xolmis
 
 ## 2. Set Up Your Environment
 
-Follow the steps on Setting Up Your Development Environment.
+Follow the steps on [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Development-Environment).
 
 ## 3. Explore the Codebase
 
-Browse through the Code Structure and Modules to get familiar.
+Browse through the [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules) to get familiar.
 
 # Ways to Contribute
 
