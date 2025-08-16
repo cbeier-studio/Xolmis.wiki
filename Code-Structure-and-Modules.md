@@ -69,8 +69,9 @@ Media | Associate photos, sound, and documents
 
 Each module includes:
 
-- A **data controller** class (`T[Entity]`)
-- A **form/unit** for user interface interaction
+- A **data model** class (`T[Entity]`)
+- A **data controller** class (`T[Entity]Repository`)
+- A **form/unit** for user interface interaction (insert/edit routines)
 - Validation routines and mapping helpers
 
 Module models live in the `/source/models` directory:
