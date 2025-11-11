@@ -65,7 +65,7 @@ Individuals | Store individual birds' info
 Captures | Store bird captures and measurements data
 Feathers | Handle feather samples and traits
 Nests | Track nesting data and related entries, including nest revisions and eggs
-Media | Associate photos, sound, and documents
+Media | Associate photos, sound, videos, and documents
 
 Each module includes:
 
@@ -83,11 +83,13 @@ Module models live in the `/source/models` directory:
 - `models_breeding.pp`: Classes of nests, nest revisions, and eggs
 - `models_geo.pp`: Classes of gazetteer and POIs
 - `models_institutions.pp`: Classes of institutions
-- `models_media.pp`: Classes of images, audio recordings, and documents
+- `models_media.pp`: Classes of images, audio recordings, videos, and documents
+- `models_methods.pp`: Classes of methods
 - `models_people.pp`: Classes of researchers
 - `models_permits.pp`: Classes of permits
 - `models_projects.pp`: Classes of projects
-- `models_sampling.pp`: Classes of methods, expeditions, surveys, sampling plots, specimens, and related data
+- `models_sampling.pp`: Classes of expeditions, surveys, and related data
+- `models_sampling_plots.pp`: Classes of sampling plots
 - `models_sightings.pp`: Classes of sightings
 - `models_specimens.pp`: Classes of specimens
 - `models_taxonomy.pp`: Classes of ornithological taxa
