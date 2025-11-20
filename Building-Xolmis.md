@@ -18,6 +18,9 @@ Material for MkDocs | Theme and plugins for MkDocs
 Git | Version control
 Inno Setup | To build a Windows installer
 
+> [!NOTE]
+> Material for MkDocs [announced](https://squidfunk.github.io/mkdocs-material/blog/2025/11/05/zensical/) that will retire it and they will focus on a new tool called [Zensical](https://zensical.org/), a next-gen static site generator. It is compatible with Material for MkDocs and we plan to migrate to Zensical in the future, since the Material for MkDocs will receive critical bug fixes only until November 2026.
+
 # Build Workflow Overview
 
 ## Step 1: Compile the Application Binary
@@ -100,18 +103,3 @@ You may create a `Makefile` or Python `build.py` to automate the whole process. 
 - **MkDocs errors**: Run `pip install mkdocs mkdocs-material`
 - **FPDoc not found**: Ensure FPC's bin folder is in your PATH
 - **Compiler errors**: Open `.lpi` in Lazarus and rebuild manually
-
-# Final Result
-
-After running all steps, you should have:
-
-```
-output/
-├── bin/
-│   └── xolmis_desktop.exe
-├── docs/
-│   ├── user_guide/        # HTML from MkDocs
-│   └── fpdoc/             # Technical reference
-```
-
-Everything in place for testing, documentation review, or packaging a release.
