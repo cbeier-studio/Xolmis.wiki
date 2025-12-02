@@ -1,78 +1,50 @@
-> [!WARNING]
-> This page is under review and may contain incorrect information.
+The **Xolmis** project is evolving to provide a robust ecosystem for ornithological data management.  
+This roadmap consolidates the technical document into clear milestones for Mobile and Desktop applications.
 
-Xolmis Desktop is evolving as a powerful system for managing ornithological data. This page outlines the development roadmap, highlighting current priorities, upcoming features, architectural goals, and long-term aspirations.
+## Short-Term Goals (Q4 2025 – Q2 2026)
 
-We believe in building tools that are modular, interoperable, and deeply aligned with real-world scientific workflows. The roadmap below is collaborative and adaptive — shaped by user feedback, contributor ideas, and research field realities.
+- **Core Features**
+  - Finalize **Quick Entry** tool for batch data insertion.
+  - Complete **Import Wizard** with column mapping for CSV, JSON, ODS, XLSX, XML, DBF.
+- **Reporting**
+  - Implement missing **LazReport** layouts for basic reports.
+- **Band Management**
+  - Semi-automated stock flow for bands during capture events.
+- **Maintenance Tools**
+  - Improve optimization and backup workflows.
 
-#  Current Priorities
+## Mid-Term Goals (2026 – 2027)
 
-These are the main areas of active development:
+- **Quality of Life Improvements**
+  - Undo data changes from the record history.
+  - New batch of specimens from a capture.
+  - Copy record to the clipboard.
+  - Auto-update system.
+  - Add geographical coordinates from a map.
+- **Interoperability**
+  - Add support for Darwin Core format.
+  - Add support for Ecological Markup Language (EML) format.
+  - Export to eBird Record Format.
+  - Strengthen import/export with **Xolmis Mobile**.
 
-Priority | Description
---- | ---
-Bug Fixing | Resolving open issues from early releases
-Performance Optimization | Indexing, caching, and form responsiveness for large datasets
-Validation Logic | Implementing contextual field validation and user feedback mechanisms
-Import Utilities | Implement the Import Wizard for common file types with unknown schemas
-Internationalization | Expanding language packs and translation support
-Navigation Enhancements | Refining menus, icons, and dashboard visibility
-Report System | Adding templated reports and batch printing features
-Taxonomy Unification | Use just Clements Checklist bird taxonomy for compatibility with eBird
+## Long-Term Vision (2027 – 2028+)
 
-# Near-Term Goals (0–6 months)
+- **Advanced Features**
+  - R or Python scripts integration.
+  - Taxonomic synonymy and hierarchical queries.
+- **Collaboration**
+  - Multi-user synchronization with PostgreSQL backends.
+  - Role-based access control for projects and surveys.
+- **Cloud Integration**
+  - REST API for third-party applications.
+  - Optional cloud sync for collaborative projects.
 
-Feature/Area | Target Benefit
---- | ---
-Darwin Core and EML Formats Support | Interoperability with other platforms and softwares
-Export to eBird CSV Format | Improve interoperability with eBird platform
-Source of Data and License Notes | Manage data licensing and usage
-Automatic Software Update | Improve users' quality of life
+## Roadmap Principles
 
-# Mid-Term Goals (6–12 months)
+- **Transparency**: All planned features are tracked in GitHub Issues.  
+- **Offline-first**: Usable in remote fieldwork settings.
+- **Interoperable**: Compatible with scientific data standards
+- **Community Feedback**: Suggestions from contributors and researchers shape priorities.  
+- **Incremental Development**: Features delivered in small, stable iterations.  
+- **Scientific Rigor**: Data structures and workflows follow biodiversity informatics best practices.  
 
-> [!NOTE]
-> Working on it.
-
-Feature/Area | Target Benefit
---- | ---
-Improve Map Viewer | .
-Improve Media Navigation | .
-Start Page with Dashboard | .
-
-# Long-Term Vision (1 year and beyond)
-
-> [!NOTE]
-> Working on it.
-
-# Guiding Development Principles
-
-We’re committed to building software that is:
-
-- Modular: Easy to adapt and extend
-- Offline-first: Usable in remote fieldwork settings
-- Interoperable: Compatible with scientific data standards
-- Transparent: Open source, auditable, and community-driven
-- Science-oriented: Built around actual research workflows
-
-# Contributor Opportunities
-
-Looking to contribute? Focus areas include:
-
-- Translating UI elements and help materials
-- Writing unit tests or validating taxonomic structures
-- Improving export routines and schema mappings
-- Designing UI enhancements or navigation layouts
-- Documenting hidden workflows and power-user tips
-
-See How to Contribute for everything you need to get started.
-
-# Feedback and Suggestions
-
-Have an idea, feature request, or use case we haven’t covered? Start a discussion or open an issue in the GitHub repository. We prioritize features that:
-
-- Help real-world researchers work more effectively
-- Promote open science and reproducibility
-- Expand the reach and usability of Xolmis across communities
-
-Let’s build something meaningful, together.
