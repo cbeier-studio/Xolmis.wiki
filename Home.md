@@ -4,7 +4,7 @@ Thank you for visiting the Xolmis Developer Wiki! This space is dedicated to hel
 
 Xolmis is built with Free Pascal and Lazarus, and it integrates with [Xolmis Mobile](https://github.com/cbeier-studio/xolmis_mobile), providing an ecosystem for robust data collection, curation, and interoperability across platforms.
 
-# Purpose of this Wiki
+## Purpose of this Wiki
 
 The goal of this Wiki is to provide developers with clear and practical guidance on:
 
@@ -16,12 +16,12 @@ The goal of this Wiki is to provide developers with clear and practical guidance
 
 Whether you're planning to contribute code, report issues, suggest enhancements, or simply explore how it all works — you're in the right place!
 
-# Recommended Topics
+## Recommended Topics
 
 Click on a section below to get started:
 
 - [Project Overview](https://github.com/cbeier-studio/Xolmis/wiki/Project-Overview)
-- [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Develpment-Environment)
+- [Setting Up Your Development Environment](https://github.com/cbeier-studio/Xolmis/wiki/Setting-Up-Your-Development-Environment)
 - [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
 - [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
 - [Database Structure](https://github.com/cbeier-studio/Xolmis/wiki/Database-Structure)
@@ -31,7 +31,7 @@ Click on a section below to get started:
 - [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
 - [Data Formats and Interoperability](https://github.com/cbeier-studio/Xolmis/wiki/Data-Formats-and-Interoperability)
 
-# Need Support or Want to Get Involved?
+## Need Support or Want to Get Involved?
 
 Have a question, idea, or contribution in mind? Feel free to open an issue or contact the maintainer. We appreciate your curiosity and collaboration!
 
