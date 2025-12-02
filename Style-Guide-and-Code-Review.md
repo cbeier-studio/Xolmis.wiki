@@ -62,6 +62,7 @@ Prefix | Domain or Purpose | Subfolder | Example
 `ubatch_` | Batch insert dialogs | `/source/edit_dialogs` | `ubatch_bands.pp`
 `uedt_` | Edit dialogs | `/source/edit_dialogs` | `uedt_capture.pp`
 `models_` | Data model units | `/source/models` | `models_breeding.pp`
+`io_` | File import and export units | `/source/io` | `io_csv.pp`
 `ufrm_` | Forms that open in tabs | `/source/screens` | `ufrm_customgrid.pp`
 `utils_` | Utilitary units | `/source/utils` | `utils_backup.pp`
 
