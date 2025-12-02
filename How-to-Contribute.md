@@ -86,7 +86,7 @@ Issues are tagged and tracked regularly — your feedback helps improve the proj
 - [Project Overview](https://github.com/cbeier-studio/Xolmis/wiki/Project-Overview)
 - [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
 - [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
-- FPDoc and Technical Documentation
+- [FPDoc and Technical Documentation](https://github.com/cbeier-studio/Xolmis/wiki/FPDoc-and-Technical-Documentation)
 - [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
 
 ## Contributor Etiquette
@@ -103,5 +103,5 @@ Let’s keep our community respectful and productive:
 
 Every contribution matters. Whether you're fixing a typo or building a key feature, you're helping make **Xolmis** a powerful tool for science and biodiversity.
 
-Welcome to the flock 🐦
+Welcome to the flock!
 
