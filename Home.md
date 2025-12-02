@@ -25,7 +25,7 @@ Click on a section below to get started:
 - [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
 - [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
 - [Database Structure](https://github.com/cbeier-studio/Xolmis/wiki/Database-Structure)
-- FPDoc and Technical Documentation
+- [FPDoc and Technical Documentation](https://github.com/cbeier-studio/Xolmis/wiki/FPDoc-and-Technical-Documentation)
 - [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
 - [Building Xolmis](https://github.com/cbeier-studio/Xolmis/wiki/Building-Xolmis)
 - [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
