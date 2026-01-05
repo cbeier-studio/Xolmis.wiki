@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page is under review and may contain incorrect information.
-
 The **Xolmis** project uses **FPDoc** (Free Pascal Documentation Tool) to generate technical documentation directly from source code comments. This ensures that the documentation is always aligned with the codebase and provides developers with a reliable reference.
 
 ## What is FPDoc?
@@ -19,6 +16,8 @@ In Xolmis, FPDoc is used to document:
 
 - Use the [FPDoc Editor](https://wiki.lazarus.freepascal.org/FPDoc_Editor) in the Lazarus IDE to write the comments.
 
+Documentation files are stored in the `source_docs/` directory of the repository.
+
 ## Generating Documentation
 
 To generate documentation:
@@ -28,7 +27,10 @@ To generate documentation:
 - Edit or add missing entries.
 - Run FPDoc to build the documentation output (HTML, CHM, etc.).
 
-Documentation files are stored in the `docs/` directory of the repository.
+``` bash
+cd source_docs
+fpdoc --project=xolmis_fpdoc_project.xml --format=html --package=Xolmis --output=html_docs
+```
 
 ## Documentation Structure in Xolmis
 
