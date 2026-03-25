@@ -23,11 +23,12 @@ The MkDocs configuration file (`mkdocs.yml`) and the Inno Setup script (`xolmis-
 All core logic and GUI functionality resides inside the `/source` folder, segmented into specific technical domains:
 
 - **data**: Database schemas, SQL helpers, and persistent storage logic.
-- **data modules**: All data module units.
+- **data_modules**: All data module units.
 - **dialogs**: Generic and custom dialog units for auxiliary tasks (e.g., confirmation, selection).
 - **edit_dialogs**: Dialogs specifically designed for creating and editing records.
 - **io**: Import and export libraries.
 - **models**: ORM-style classes representing database entities and encapsulating business logic.
+- **modules**: Module controller classes used in `TfrmCustomGrid`.
 - **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
 - **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
 
@@ -70,7 +71,8 @@ Media | Associate photos, sound, videos, and documents
 Each module includes:
 
 - A **data model** class (`T[Entity]`)
-- A **data controller** class (`T[Entity]Repository`)
+- A **data repository** class (`T[Entity]Repository`)
+- A **module controller** class (`T[Entity]ModuleController`)
 - A **form/unit** for user interface interaction (insert/edit routines)
 - Validation routines and mapping helpers
 
@@ -96,6 +98,24 @@ Module models live in the `/source/models` directory:
 - `models_users.pp`: Classes of users
 - `models_xmobile.pp`: Classes of Xolmis Mobile records
 
+And module controllers live in the `/source/modules` directory:
+
+- `modules_core.pp`: Ancestor controller classes
+- `modules_bands.pp`: Controllers for bands
+- `modules_birds.pp`: Controllers for individuals, captures, and feathers
+- `modules_botany.pp`: Controllers for botanical taxa
+- `modules_breeding.pp`: Controllers for nests, nest revisions, and eggs
+- `modules_gazetteer.pp`: Controllers for gazetteer
+- `modules_institutions.pp`: Controllers for institutions
+- `modules_methods.pp`: Controllers for methods
+- `modules_people.pp`: Controllers for researchers
+- `modules_permits.pp`: Controllers for permits
+- `modules_projects.pp`: Controllers for projects
+- `modules_sampling.pp`: Controllers for expeditions, surveys, and related data
+- `modules_sampling_plots.pp`: Controllers for sampling plots
+- `modules_sightings.pp`: Controllers for sightings
+- `modules_specimens.pp`: Controllers for specimens
+
 # UI and Form Architecture
 
 The interface follows a consistent layout using native Lazarus components:
@@ -112,7 +132,7 @@ Modules communicate through:
 
 - Centralized data bus for shared records (such as user identity, project config)
 - Schema definitions used across forms and exporters
-- Utility methods and enums accessible via `models/model_*.pp`
+- Utility methods and enums accessible via `models/models_*.pp` and `modules/modules_*.pp`
 
 This keeps cross-module logic minimal and ensures easy debugging and scaling.
 
@@ -150,6 +170,7 @@ Database related functions live in `/source/data` directory:
 - `data_count.pp`: Record count methods
 - `data_filters.pp`: Methods related to data filtering
 - `data_getvalue.pp`: Methods to get specific values from database
+- `data_schema.pp`: Classes to store the database schema
 - `data_search.pp`: Default SQL query for each table
 - `data_setparam.pp`: Methods to set SQL query parameters
 
