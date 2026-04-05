@@ -172,6 +172,7 @@ Database related functions live in `/source/data` directory:
 - `data_getvalue.pp`: Methods to get specific values from database
 - `data_schema.pp`: Classes to store the database schema
 - `data_search.pp`: Default SQL query for each table
+- `data_services.pp`: Service classes with helpers to edit data
 - `data_setparam.pp`: Methods to set SQL query parameters
 
 File I/O, import and export functions live in `/source/io` directory:
