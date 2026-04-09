@@ -58,7 +58,6 @@ Dependencies needed to build the Xolmis from source.
 - [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls): `atflatcontrols_package` 2.1
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
-- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**
 
 ## Custom packages
 
@@ -67,3 +66,4 @@ Dependencies needed to build the Xolmis from source.
 ## Other packages
 
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
+- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, do not need to be installed.
