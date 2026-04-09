@@ -28,10 +28,11 @@ Inno Setup | To build a Windows installer
 Use Lazarus IDE or command line:
 
 ```bash
-lazbuild source/Xolmis.lpi
+lazbuild --build-mode=Release-Win64 source/Xolmis.lpi
+lazbuild --build-mode=Release-MacOS source/Xolmis.lpi
 ```
 
-This creates an executable (e.g. `xolmis.exe`) in the root or `output/` folder depending on project settings.
+This creates an executable (e.g. `xolmis.exe`) in the output folder depending on project settings.
 
 ## Step 2: Generate Code Documentation with FPDoc
 
