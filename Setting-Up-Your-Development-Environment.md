@@ -10,7 +10,13 @@ To generate the documentation, you will need also:
 - [FPDoc](https://www.freepascal.org/docs-html/fpdoc/fpdoc.html) (installed with Lazarus)
 - [Python](https://www.python.org/) 3.8+ with [pip](https://pip.pypa.io/en/stable/)
 - [MkDocs](https://mkdocs.org/)
+```bash
+pip install mkdocs
+```
 - [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+```bash
+pip install mkdocs-material
+```
 
 To translate Xolmis, we recommend installing also:
 
