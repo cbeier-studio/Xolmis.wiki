@@ -15,6 +15,8 @@ python -m ensurepip --upgrade
 - [MkDocs](https://mkdocs.org/)
 ```bash
 pip install mkdocs
+pip install mkdocs-badges
+pip install mkdocs-static-i18n
 ```
 - [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 ```bash
