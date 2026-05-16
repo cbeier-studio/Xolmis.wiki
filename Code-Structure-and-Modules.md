@@ -29,6 +29,7 @@ All core logic and GUI functionality resides inside the `/source` folder, segmen
 - **io**: Import and export libraries.
 - **models**: ORM-style classes representing database entities and encapsulating business logic.
 - **modules**: Module controller classes used in `TfrmCustomGrid`.
+- **providers**: Providers of SQL scripts for each module.
 - **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
 - **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
 
@@ -70,6 +71,7 @@ Media | Associate photos, sound, videos, and documents
 
 Each module includes:
 
+- A **SQL provider** class (`T[Entity]SQL`)
 - A **data model** class (`T[Entity]`)
 - A **data repository** class (`T[Entity]Repository`)
 - A **module controller** class (`T[Entity]ModuleController`)
