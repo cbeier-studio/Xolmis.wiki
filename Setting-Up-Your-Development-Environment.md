@@ -59,7 +59,7 @@ Dependencies needed to build the Xolmis from source.
 ## Online Package Manager
 
 - [**Dynamic Database Controls**](https://github.com/MWASoftware/ibcontrols): `ibcontrols` 1.0.1
-- [**DCPCrypt**](https://wiki.lazarus.freepascal.org/DCPcrypt): `dcpcrypt` 2.0.4.2
+- [**HashLib4Pascal**](https://github.com/Xor-el/HashLib4Pascal): `HashLib4PascalPackage` 4.2
 - [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 - [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4+, `lazmapviewer_bgra` 0.2.4+
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
@@ -72,9 +72,9 @@ Dependencies needed to build the Xolmis from source.
 
 ## Custom packages
 
-- **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
+- **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
 
 ## Other packages
 
-- [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, needs to be installed manually.
-- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, do not need to be installed.
+- [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
+- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, *do not need to be installed*.
