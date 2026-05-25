@@ -17,6 +17,7 @@ MkDocs | For user manual generation
 Material for MkDocs | Theme and plugins for MkDocs
 Git | Version control
 Inno Setup | To build a Windows installer
+[Xolmis Taxonomy Editor](https://github.com/cbeier-studio/Xolmis_Tools/tree/main/taxonomy_editor) | To generate data resources
 
 > [!NOTE]
 > Material for MkDocs [announced](https://squidfunk.github.io/mkdocs-material/blog/2025/11/05/zensical/) that will retire it and they will focus on a new tool called [Zensical](https://zensical.org/), a next-gen static site generator. It is compatible with Material for MkDocs and we plan to migrate to Zensical in the future, since the Material for MkDocs will receive critical bug fixes only until November 2026.
@@ -57,46 +58,33 @@ mkdocs build
 
 The rendered website will be in `site/`.
 
-## Step 4: Organize Final Output
+## Step 4: Generate Data Resources
 
-Prepare distribution folder:
+Use **Xolmis Taxonomy Editor** from [Xolmis Tools](https://github.com/cbeier-studio/Xolmis_Tools) to generate the data resource files needed for user database creation. These files are in the `resources` folder, but if you need to update them, this tool will make it easy. The resources and the steps to generate them are as follows:
 
-```bash
-mkdir -p output/bin
-mkdir -p output/docs
-mkdir -p output/fpdoc
+- `zoo_taxa_seed.jsonl`: This file fills the `zoo_taxa` table in a newly created Xolmis database. Just head to the **Taxa** page, click **Export**, and choose **Xolmis Desktop complete taxonomy**.
+- `taxon_ranks_XX-XX.jsonl`: For each supported language (with `XX-XX` as the language code, like `pt-BR`), there will be a file to populate the `taxon_ranks` table when setting up a new database in Xolmis. Just head to the **Taxon Ranks** page, click **Export**, and select **Taxon ranks list**.
+- `methods_XX-XX.jsonl`: For each supported language (with `XX-XX` as the language code, like `pt-BR`), there will be a file to populate the `methods` table in a newly created Xolmis database. Just head to the **Methods** page, click **Export**, and select **Methods list**.
 
-# Copy compiled binary
-cp xolmis_desktop.exe output/bin/
+> [!IMPORTANT]
+> Remember to copy the generated files to the `resources` folder.
 
-# Copy FPDoc files
-cp -r output/fpdoc/* output/docs/fpdoc/
+## Step 5: Packaging
 
-# Copy MkDocs user guide
-cp -r docs/site/* output/docs/user_guide/
-```
+Xolmis distribution packages are created individually for each platform.
 
-Optional: create a zip archive for distribution
+### Windows
+
+Use the **Inno Setup Compiler** to generate a Windows installer.
 
 ```bash
-zip -r xolmis_build.zip output/
+cd xolmis
+iscc "xolmis-setup.iss"
 ```
 
-# Platform Compatibility
+### MacOS
 
-You can compile Xolmis for:
-
-OS | Lazarus Target
---- | ---
-Windows | Win64 (default)
-Linux | GTK2 or GTK3
-macOS | Cocoa widgetset
-
-Make sure to update project settings (`Project → Project Options → Compiler`) before compiling for other platforms.
-
-# Makefile or Script Option
-
-You may create a `Makefile` or Python `build.py` to automate the whole process. See Automating the Build Process for templates.
+> Not implemented yet.
 
 # Troubleshooting Tips
 
