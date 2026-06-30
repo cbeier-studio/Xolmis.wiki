@@ -11,8 +11,9 @@ Format | Description | Import | Export
 --- | --- | :---: | :---:
 `.csv` / `.tsv` | Comma- or Tab-Separated Values | ✔️ Yes | ✔️ Yes
 `.json` | JavaScript Object Notation; flexible structure for nested data; sync with Xolmis Mobile | ✔️ Yes | ✔️ Yes
-`.ndjson` | Newline Delimited JSON; for batch data processing or streaming | 📝 Planned | 📝 Planned
+`.jsonl` / `.ndjson` | JSON Lines / Newline Delimited JSON; for batch data processing or streaming | ✔️ Yes | ✔️ Yes
 `.xml` | Extensible Markup Language; used for structured hierarchical data | ✔️ Yes | ✔️ Yes
+`.xls` | Microsoft Excel 97-2004 | ✔️ Yes | ❌ No
 `.xlsx` | Microsoft Excel | ✔️ Yes | ✔️ Yes
 `.ods` | Open Document Spreadsheet | ✔️ Yes | ✔️ Yes
 `.dbf` | dBase Format. Legacy format used in GIS and database systems | ✔️ Yes | ❌ No
@@ -78,7 +79,7 @@ Users can export data via:
 - Configuration of delimiters, decimal separator, and field sets.
 - Selection of destination format (`CSV`, `JSON`, `KML`, `XML`, etc.).
 
-Export logic is abstracted in `source/data/data_export.pp` unit, promoting reuse and standard compliance.
+Export logic is abstracted in `source/io/io_core.pp` unit, promoting reuse and standard compliance.
 
 # Technical Notes
 
@@ -96,12 +97,12 @@ Upcoming features include:
 - Batch import of files with same schema.
 - Schema validation of formats like XML and JSON.
 - Import routines for Darwin Core Archive (DwC-A) packages.
-- eBird Checklist Format import/export.
+- eBird Checklist Format export.
 
 # Developer References
 
 To contribute to format logic or interoperability features:
 
-- Currently, see `source/data/data_export.pp` and `source/data/data_import.pp`.
+- Currently, see `source/io/io_core.pp` and `source/io/io_*.pp`.
 - Check record definitions in `source/models` .
 - Follow transformation patterns using centralized mapping helpers.
