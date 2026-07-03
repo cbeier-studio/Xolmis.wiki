@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page is under review and may contain incorrect information.
-
 The Xolmis Desktop application is designed for clarity, maintainability, and extensibility. Built using Free Pascal and the Lazarus IDE, the codebase is modular by design, allowing researchers and developers to easily add features or fix bugs without breaking unrelated functionality.
 
 # Folder structure
@@ -27,11 +24,13 @@ All core logic and GUI functionality resides inside the `/source` folder, segmen
 - **dialogs**: Generic and custom dialog units for auxiliary tasks (e.g., confirmation, selection).
 - **edit_dialogs**: Dialogs specifically designed for creating and editing records.
 - **io**: Import and export libraries.
+- **metadarkstyle**: [MetaDarkStyle](https://github.com/zamtmn/metadarkstyle) sources, for Windows dark mode.
 - **models**: ORM-style classes representing database entities and encapsulating business logic.
 - **modules**: Module controller classes used in `TfrmCustomGrid`.
 - **providers**: Providers of SQL scripts for each module.
 - **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
 - **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
+- `ufrm_main.pp`: Main form source file.
 
 The Lazarus `.lpi` and `.lpr` project files reside in the `/source` directory, referencing necessary units for compilation.
 
@@ -49,22 +48,22 @@ Here’s a snapshot of several key domain modules and their structure:
 
 Module Name | Purpose
 --- | ---
-Gazetteer | Manage toponyms data
-Sampling plots | Manage sampling plots or net stations and permanent nets data
+Gazetteer | Manage toponyms
+Sampling plots | Manage sampling plots or net stations and permanent nets
 Institutions | Store institutions data
 Researchers | Store people data
-Projects | Manage projects data, goals, chronogram, budgets, and expenses
+Projects | Manage projects, goals, chronogram, budgets, and expenses
 Permits | Store legal and institutional permit info
 Taxa | Store the ornithological taxonomy (read only)
 Botanical taxa | Manage the botanical taxonomy
 Methods | Store sampling methods info
 Expeditions | Store fieldwork expeditions info
 Surveys | Manage surveys, mist nets, weather log, and vegetation data
-Sightings | Manage bird sightings data
-Specimens | Manage collected samples data
+Sightings | Manage bird sightings and occurrence points
+Specimens | Manage collected samples
 Bands | Manage the bird bands stock (CEMAVE/Brazil)
 Individuals | Store individual birds' info
-Captures | Store bird captures and measurements data
+Captures | Store bird captures and measurements
 Feathers | Handle feather samples and traits
 Nests | Track nesting data and related entries, including nest revisions and eggs
 Media | Associate photos, sound, videos, and documents
@@ -172,7 +171,8 @@ Database related functions live in `/source/data` directory:
 - `data_count.pp`: Record count methods
 - `data_filters.pp`: Methods related to data filtering
 - `data_getvalue.pp`: Methods to get specific values from database
-- `data_schema.pp`: Classes to store the database schema
+- `data_providers.pp`: Interfaces and classes for SQL providers
+- `data_schema.pp`: Classes to store the database schema and its rules
 - `data_search.pp`: Default SQL query for each table
 - `data_services.pp`: Service classes with helpers to edit data
 - `data_setparam.pp`: Methods to set SQL query parameters
@@ -180,20 +180,14 @@ Database related functions live in `/source/data` directory:
 File I/O, import and export functions live in `/source/io` directory:
 
 - `io_core.pp`: Import and export related classes and enums
-- `io_csv.pp`: CSV file import and export classes and routines
-- `io_json.pp`: JSON file import and export classes and routines
+- `io_csv.pp`: CSV/TSV file import and export classes and routines
+- `io_json.pp`: JSON/JSONL file import and export classes and routines
 - `io_ods.pp`: ODS file import and export classes and routines
 - `io_xlsx.pp`: XLSX file import and export classes and routines
 - `io_xml.pp`: XML file import and export classes and routines
-- `io_dbf.pp`: DBF file import classes and routines
+- `io_dbf.pp`: DBF file import only classes and routines
 - `io_ebird_csv.pp`: eBird Record Format CSV file import and export classes and routines
-- `io_banding_csv.pp`: Banding CSV files import and export classes and routines
-- `io_nesting_csv.pp`: Nesting CSV files import and export classes and routines
+- `io_banding_csv.pp`: Banding CSV files import classes and routines
+- `io_nesting_csv.pp`: Nesting CSV files import classes and routines
 
 These files are lightweight and reused across modules, promoting DRY principles.
-
-# Next Steps for Developers
-
-- **Explore the Modules Directory**: Start with one module — e.g., `models_specimens.pp` — to learn the architecture.
-- **Review Shared Schemas**: See how entities are represented consistently across UI, database, and export layers.
-- **Extend a Module**: Try adding a new field or validator to a domain table and observe how changes propagate.
