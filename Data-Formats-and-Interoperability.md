@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page is under review and may contain incorrect information.
-
 Xolmis Desktop is designed to manage and exchange ornithological data in ways that are efficient, consistent, and interoperable with broader scientific ecosystems. The application supports multiple file formats tailored to fieldwork, data analysis, institutional compliance, and integration with biodiversity repositories.
 
 This page details the supported formats, their use cases, internal structures, and plans for future integrations.
@@ -26,9 +23,6 @@ Format | Description | Import | Export
 `.pdf` | Portable Document Format; print-friendly exports of reports | ❌ No | ✔️ Yes
 
 > [!NOTE]
-> When importing, there is no automatic detection of delimiters, encoding or decimal separators. The user needs to configure it manually. User can manually map fields when necessary.
-
-> [!NOTE]
 > Export options include format and field selection, with previous filtering.
 
 # Sync with Xolmis Mobile
@@ -40,26 +34,6 @@ Xolmis Desktop and Xolmis Mobile exchange data via:
 - Conflict resolution: implemented via timestamps and record flags
 
 This allows users to collect observations offline in the field and later merge them seamlessly into the desktop database.
-
-# Interoperability Standards
-
-## Darwin Core (DwC)
-
-Xolmis is planned to export data using Darwin Core terms for integration with biodiversity databases:
-
-Darwin Core Term | Source Field in Xolmis
---- | ---
-`scientificName` | `FormattedName` / `FullName`
-`eventDate` | `InsertDate`
-`locationID` | `LocalityId`
-`occurrenceID` | `Guid`
-`recordedBy` | `UserInserted` / contributor details
-
-Export routines are modular, and mappings are maintained in `source/data/data_export.pp` for future extensibility.
-
-## EML (Ecological Metadata Language)
-
-Planned support for exporting collection metadata in XML format to describe datasets, methods, and sampling events.
 
 # Geospatial Exports
 
@@ -77,7 +51,7 @@ Users can export data via:
 
 - Batch export for multiple records in one file.
 - Configuration of delimiters, decimal separator, and field sets.
-- Selection of destination format (`CSV`, `JSON`, `KML`, `XML`, etc.).
+- Selection of destination format (`CSV`, `JSON`, `XML`, etc.).
 
 Export logic is abstracted in `source/io/io_core.pp` unit, promoting reuse and standard compliance.
 
@@ -91,8 +65,6 @@ Export logic is abstracted in `source/io/io_core.pp` unit, promoting reuse and s
 Upcoming features include:
 
 - eBird Record Format, Darwin Core, and EML import/export will enable integration with other platforms and data portals.
-- Encoding selection on export and automatic detection on import.
-- Automatic detection of delimiter and decimal separator for CSV import.
 - Geographical coordinates conversion on import or export.
 - Batch import of files with same schema.
 - Schema validation of formats like XML and JSON.
