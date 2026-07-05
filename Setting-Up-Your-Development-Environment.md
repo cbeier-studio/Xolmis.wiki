@@ -45,7 +45,7 @@ Dependencies needed to build the Xolmis from source.
 ## Comes with FPC/Lazarus
 
 - [**FCL**](https://wiki.freepascal.org/FCL): `FCL` 1.0.1
-- [**LCL**](https://wiki.freepascal.org/LCL): `LCL` 3.0.0.2
+- [**LCL**](https://wiki.freepascal.org/LCL): `LCL` 4.0+
 - [**LazUtils**](https://wiki.freepascal.org/LazUtils): `LazUtils` 1.0
 - [**SQLDB**](https://wiki.freepascal.org/SQLdb_Package): `SQLDBLaz` 1.0.2
 - [**SDF**](https://wiki.freepascal.org/SDF): `SDFLaz` 0.1.1
@@ -61,12 +61,12 @@ Dependencies needed to build the Xolmis from source.
 - [**Dynamic Database Controls**](https://github.com/MWASoftware/ibcontrols): `ibcontrols` 1.0.1
 - [**HashLib4Pascal**](https://github.com/Xor-el/HashLib4Pascal): `HashLib4PascalPackage` 4.2
 - [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
-- [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 0.2.4+, `lazmapviewer_bgra` 0.2.4+
-- [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.5.6+
-- [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 7.7+
+- [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 1.0.2+, `lazmapviewer_bgra` 1.0.2+
+- [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.6.6+
+- [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 9.0.2+
 - [**Virtual Tree View**](https://github.com/blikblum/VirtualTreeView-Lazarus): `laz.virtualtreeview_package` 5.5.3.1
-- [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 1.16, `laz_fpspreadsheet_dataset` 1.16
-- [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls): `atflatcontrols_package` 2.1
+- [**FPSpreadsheet**](https://wiki.lazarus.freepascal.org/FPSpreadsheet): `laz_fpspreadsheetexport_visual` 2.0, `laz_fpspreadsheet_dataset` 2.0
+- [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls): `atflatcontrols_package` 2.3
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
 
