@@ -1,6 +1,4 @@
-# Architecture
-
-## Architectural style
+# Architectural style
 
 Xolmis follows a layered, module-centric desktop architecture:
 
@@ -13,7 +11,7 @@ Xolmis follows a layered, module-centric desktop architecture:
 
 The architecture is mostly monolithic in deployment (single desktop app), with clear internal separation by units/folders.
 
-## High-level structure
+# High-level structure
 
 ```mermaid
 flowchart TB
@@ -39,7 +37,7 @@ flowchart TB
   Grid --> Reports
 ```
 
-## Source organization (macro)
+# Source organization (macro)
 
 Main architecture folders under source:
 
@@ -52,7 +50,7 @@ Main architecture folders under source:
 - source/screens: reusable, feature-rich screens such as custom grid and print preview (16 files).
 - source/dialogs: operation dialogs (import, export, settings, admin, etc.) (81 files).
 
-## Startup and runtime bootstrap
+# Startup and runtime bootstrap
 
 Entry point:
 
@@ -64,9 +62,9 @@ Core runtime objects:
 - TfrmMain (source/ufrm_main.pp): shell/navigation surface and actions.
 - TfrmCustomGrid (source/screens/ufrm_customgrid.pp): operational workspace for data modules (grid, filters, media, summary, map, print actions).
 
-## Layers and responsibilities
+# Layers and responsibilities
 
-### 1) Presentation layer
+## 1) Presentation layer
 
 Main units:
 
@@ -81,7 +79,7 @@ Responsibilities:
 - User interactions for CRUD, filtering, import/export, and reporting.
 - Visual features (dark mode handling, map plugins, media panels, child grids).
 
-### 2) Application layer (module controllers)
+## 2) Application layer (module controllers)
 
 Main units:
 
@@ -95,7 +93,7 @@ Responsibilities:
 - Search and quick-filter composition.
 - Submodule composition for parent-child datasets.
 
-### 3) Domain and repositories
+## 3) Domain and repositories
 
 Main units:
 
@@ -108,7 +106,7 @@ Responsibilities:
 - Repository contract (TXolmisRepository) for CRUD/hydration/access patterns.
 - Domain-specific repositories (bands, captures, nests, sightings, taxonomy, etc.).
 
-### 4) SQL provider abstraction
+## 4) SQL provider abstraction
 
 Main units:
 
@@ -128,7 +126,7 @@ Supported backends in code:
 - PostgreSQL
 - MariaDB
 
-### 5) Data management and schema
+## 5) Data management and schema
 
 Main units:
 
@@ -142,7 +140,7 @@ Responsibilities:
 - Table/view creation and metadata seeding.
 - Common types and aliases used by search/filter/sort/query builders.
 
-### 6) IO subsystem (imports and exports)
+## 6) IO subsystem (imports and exports)
 
 Main units:
 
@@ -158,7 +156,7 @@ Responsibilities:
 - Import/export options with progress and cancellation support.
 - Wizard-based import flow and configurable export flow.
 
-### 7) Reporting subsystem
+## 7) Reporting subsystem
 
 Main units:
 
@@ -172,7 +170,7 @@ Responsibilities:
 - Dedicated report datasets and field display translation.
 - External report templates (.lrf) for domain reports.
 
-## Main dependency direction
+# Main dependency direction
 
 ```mermaid
 flowchart LR
@@ -191,9 +189,9 @@ flowchart LR
   REP --> PROV --> SQL --> DB
 ```
 
-## Main runtime flows
+# Main runtime flows
 
-### Flow A: open a module and load records
+## Flow A: open a module and load records
 
 ```mermaid
 sequenceDiagram
@@ -216,7 +214,7 @@ sequenceDiagram
   Grid-->>U: Render rows, summary, filters
 ```
 
-### Flow B: import data (wizard)
+## Flow B: import data (wizard)
 
 ```mermaid
 sequenceDiagram
@@ -237,7 +235,7 @@ sequenceDiagram
   Dlg-->>U: Progress + final log
 ```
 
-### Flow C: print/preview report
+## Flow C: print/preview report
 
 ```mermaid
 sequenceDiagram
@@ -255,7 +253,7 @@ sequenceDiagram
   Preview-->>U: Show preview / print / export PDF
 ```
 
-## Architectural strengths observed
+# Architectural strengths observed
 
 - Strong separation by folder and role (modules, models, providers, data, io, screens/dialogs).
 - Reusable module-controller pattern for many domains.
