@@ -2,37 +2,34 @@ The Xolmis Desktop application is designed for clarity, maintainability, and ext
 
 # Folder structure
 
-## Top-level Folder Structure
-
-- **bin**: Dynamic link libraries (DLLs) used at runtime.
-- **components**: Custom Lazarus components developed or adapted for Xolmis.
-- **docs**: Source files for generating the user guide and manuals.
-- **languages**: Internationalization files — translation resources for UI.
-- **reports**: Report templates for exporting structured summaries or statistics.
-- **resources**: Miscellaneous supporting files such as icons, sounds, and config snippets.
-- **source**: Source files of Xolmis.
-- **source_docs**: FPDoc-compatible documentation for internal units.
-
-The MkDocs configuration file (`mkdocs.yml`) and the Inno Setup script (`xolmis-setup.iss`) are in the root directory.
-
-## Main Source Folder
-
-All core logic and GUI functionality resides inside the `/source` folder, segmented into specific technical domains:
-
-- **data**: Database schemas, SQL helpers, and persistent storage logic.
-- **data_modules**: All data module units.
-- **dialogs**: Generic and custom dialog units for auxiliary tasks (e.g., confirmation, selection).
-- **edit_dialogs**: Dialogs specifically designed for creating and editing records.
-- **io**: Import and export libraries.
-- **metadarkstyle**: [MetaDarkStyle](https://github.com/zamtmn/metadarkstyle) sources, for Windows dark mode.
-- **models**: ORM-style classes representing database entities and encapsulating business logic.
-- **modules**: Module controller classes used in `TfrmCustomGrid`.
-- **providers**: Providers of SQL scripts for each module.
-- **screens**: Main application forms — includes navigation, dashboard, and tabbed data views.
-- **utils**: Shared libraries: converters, validators, enums, constants, and system tools.
-- `ufrm_main.pp`: Main form source file.
-
-The Lazarus `.lpi` and `.lpr` project files reside in the `/source` directory, referencing necessary units for compilation.
+```mermaid
+treeView-beta
+├── bin ## DLLs used at runtime
+├── components ## custom Lazarus components
+├── docs ## source files for generating the user guide
+├── languages ## translation resources for UI
+├── reports ## report templates for printing
+├── resources ## miscellaneous supporting files
+├── source :::highlight ## source files of Xolmis
+│   ├── data ## database schema, SQL helpers
+│   ├── data_modules ## all data module units
+│   ├── dialogs ## generic and custom dialog units
+│   ├── edit_dialogs ## dialogs for inserting and editing records
+│   ├── io ## import and export libraries
+│   ├── metadarkstyle ## MetaDarkStyle sources, for Windows dark mode
+│   ├── models ## domain models and repositories
+│   ├── modules ## module and submodule controllers
+│   ├── providers ## database abstracted SQL providers
+│   ├── screens ## main application forms
+│   ├── utils ## shared libraries
+│   ├── ufrm_main.pp ## main form
+│   ├── Xolmis.lpi
+│   └── Xolmis.lpr ## project source
+├── source_docs ## FPDoc documentation for internal units
+├── database.dbml ## database schema documentation
+├── mkdocs.yml ## MkDocs configuration file
+└── xolmis-setup.iss ## Inno Setup script
+```
 
 # Core Concepts
 
