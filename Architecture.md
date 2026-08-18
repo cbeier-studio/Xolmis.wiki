@@ -41,26 +41,26 @@ flowchart TB
 
 Main architecture folders under source:
 
-- source/models: records and repositories (31 Pascal files found).
-- source/modules: module controllers and submodules (24 files).
-- source/data: shared data abstractions, schema, management, filters, search, providers facade, services (22 files).
-- source/providers: backend-aware SQL builders per domain (22 files).
-- source/io: import/export core plus format handlers (20 files).
-- source/data_modules: runtime datasets, connections, and data wiring (14 files).
-- source/screens: reusable, feature-rich screens such as custom grid and print preview (16 files).
-- source/dialogs: operation dialogs (import, export, settings, admin, etc.) (81 files).
+- **source/models:** records and repositories (31 Pascal files found).
+- **source/modules:** module controllers and submodules (24 files).
+- **source/data:** shared data abstractions, schema, management, filters, search, providers facade, services (22 files).
+- **source/providers:** backend-aware SQL builders per domain (22 files).
+- **source/io:** import/export core plus format handlers (20 files).
+- **source/data_modules:** runtime datasets, connections, and data wiring (14 files).
+- **source/screens:** reusable, feature-rich screens such as custom grid and print preview (16 files).
+- **source/dialogs:** operation dialogs (import, export, settings, admin, etc.) (81 files).
 
 # Startup and runtime bootstrap
 
 Entry point:
 
-- source/Xolmis.lpr initializes settings, theme, splash screen, data modules, and main form.
+- `source/Xolmis.lpr` initializes settings, theme, splash screen, data modules, and main form.
 
 Core runtime objects:
 
-- TDMM (source/data_modules/udm_main.pp): central data module, SQL connectors/transations, system DB access, app-wide datasets, global provider initialization.
-- TfrmMain (source/ufrm_main.pp): shell/navigation surface and actions.
-- TfrmCustomGrid (source/screens/ufrm_customgrid.pp): operational workspace for data modules (grid, filters, media, summary, map, print actions).
+- `TDMM` (`source/data_modules/udm_main.pp`): central data module, SQL connectors/transations, system DB access, app-wide datasets, global provider initialization.
+- `TfrmMain` (`source/ufrm_main.pp`): shell/navigation surface and actions.
+- `TfrmCustomGrid` (`source/screens/ufrm_customgrid.pp`): operational workspace for data modules (grid, filters, media, summary, map, print actions).
 
 # Layers and responsibilities
 
@@ -68,10 +68,10 @@ Core runtime objects:
 
 Main units:
 
-- source/ufrm_main.pp
-- source/screens/ufrm_customgrid.pp
-- source/dialogs/*.pp
-- source/screens/ufrm_printpreview.pp
+- `source/ufrm_main.pp`
+- `source/screens/ufrm_customgrid.pp`
+- `source/dialogs/*.pp`
+- `source/screens/ufrm_printpreview.pp`
 
 Responsibilities:
 
@@ -83,8 +83,8 @@ Responsibilities:
 
 Main units:
 
-- source/modules/modules_core.pp
-- source/modules/modules_*.pp (bands, sightings, sampling, etc.)
+- `source/modules/modules_core.pp`
+- `source/modules/modules_*.pp` (bands, sightings, sampling, etc.)
 
 Responsibilities:
 
@@ -97,26 +97,26 @@ Responsibilities:
 
 Main units:
 
-- source/models/models_record_types.pp
-- source/models/models_*.pp
+- `source/models/models_record_types.pp`
+- `source/models/models_*.pp`
 
 Responsibilities:
 
-- Base entity model (TXolmisRecord) with audit and lifecycle fields.
-- Repository contract (TXolmisRepository) for CRUD/hydration/access patterns.
+- Base entity model (`TXolmisRecord`) with audit and lifecycle fields.
+- Repository contract (`TXolmisRepository`) for CRUD/hydration/access patterns.
 - Domain-specific repositories (bands, captures, nests, sightings, taxonomy, etc.).
 
 ## 4) SQL provider abstraction
 
 Main units:
 
-- source/data/data_providers.pp
-- source/providers/providers_*.pp
+- `source/data/data_providers.pp`
+- `source/providers/providers_*.pp`
 
 Responsibilities:
 
 - Interface-based SQL contract per domain table group.
-- Unified provider facade (ISQLProvider / TSQLProvider).
+- Unified provider facade (`ISQLProvider` / `TSQLProvider`).
 - Backend-aware SQL strings for table creation and CRUD/find/list operations.
 
 Supported backends in code:
@@ -130,13 +130,13 @@ Supported backends in code:
 
 Main units:
 
-- source/data/data_management.pp
-- source/data/data_schema.pp
-- source/data/data_types.pp
+- `source/data/data_management.pp`
+- `source/data/data_schema.pp`
+- `source/data/data_types.pp`
 
 Responsibilities:
 
-- Database creation and migration orchestration (SCHEMA_VERSION present in data_management).
+- Database creation and migration orchestration (`SCHEMA_VERSION` present in data_management).
 - Table/view creation and metadata seeding.
 - Common types and aliases used by search/filter/sort/query builders.
 
@@ -144,15 +144,15 @@ Responsibilities:
 
 Main units:
 
-- source/io/io_core.pp
-- source/io/io_*.pp (csv, dbf, json, ods, xlsx, xml, etc.)
-- source/dialogs/udlg_import.pp
-- source/dialogs/udlg_export.pp
+- `source/io/io_core.pp`
+- `source/io/io_*.pp` (csv, dbf, json, ods, xlsx, xml, etc.)
+- `source/dialogs/udlg_import.pp`
+- `source/dialogs/udlg_export.pp`
 
 Responsibilities:
 
 - Importer/exporter registries by extension and probing.
-- Field mapping/transformation pipeline (TFieldMapper).
+- Field mapping/transformation pipeline (`TFieldMapper`).
 - Import/export options with progress and cancellation support.
 - Wizard-based import flow and configurable export flow.
 
@@ -160,15 +160,15 @@ Responsibilities:
 
 Main units:
 
-- source/screens/ufrm_printpreview.pp
-- source/data_modules/udm_reports.pp
-- reports/*.lrf
+- `source/screens/ufrm_printpreview.pp`
+- `source/data_modules/udm_reports.pp`
+- `reports/*.lrf`
 
 Responsibilities:
 
 - LazReport preview, pagination, print, and PDF export.
 - Dedicated report datasets and field display translation.
-- External report templates (.lrf) for domain reports.
+- External report templates (`.lrf`) for domain reports.
 
 # Main dependency direction
 
