@@ -54,7 +54,6 @@ Dependencies needed to build the Xolmis from source.
 - [**Printer4Lazarus**](https://wiki.freepascal.org/Using_the_printer): `Printer4Lazarus` 0.5
 - [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9, `lr_DialogDesign` 0.3.1
 - [**MemDataSet**](https://wiki.freepascal.org/TMemDataset): `MemDSLaz` 2.1
-- [**TurboPower Internet Pro**](https://wiki.freepascal.org/TurboPower_Internet_Pro): `TurboPowerIPro` 1.0
 
 ## Online Package Manager
 
@@ -78,3 +77,4 @@ Dependencies needed to build the Xolmis from source.
 
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
 - [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, *do not need to be installed*.
+- [**Pixie HTML Rendering Engine**](https://gitlab.com/retrofoxed/pixie): `Pixie.Package.Lazarus` 1.0; *needs to be installed manually*.
