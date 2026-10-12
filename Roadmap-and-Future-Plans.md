@@ -7,7 +7,7 @@ This roadmap consolidates the technical document into clear milestones for Mobil
   - Finalize **Quick Entry** tool for batch data insertion.
   - Complete **Import Wizard** with column mapping for CSV, JSON, ODS, XLSX, XML, DBF.
 - **Reporting**
-  - Implement missing **LazReport** layouts for basic reports.
+  - Implement **Xolmis Report System (XRS)** for basic reports.
 - **Band Management**
   - Semi-automated stock flow for bands during capture events.
 - **Maintenance Tools**
