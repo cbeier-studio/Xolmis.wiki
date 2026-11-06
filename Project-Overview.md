@@ -80,8 +80,7 @@ Want to dive deeper? Here are some key pages to explore:
 - [Code Structure and Modules](https://github.com/cbeier-studio/Xolmis/wiki/Code-Structure-and-Modules)
 - [Style Guide and Code Review](https://github.com/cbeier-studio/Xolmis/wiki/Style-Guide-and-Code-Review)
 - [Database Structure](https://github.com/cbeier-studio/Xolmis/wiki/Database-Structure)
-- FPDoc and Technical Documentation
-- [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
+- [FPDoc and Technical Documentation](https://github.com/cbeier-studio/Xolmis/wiki/FPDoc-and-Technical-Documentation)
 - [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
 
 # Acknowledgements
