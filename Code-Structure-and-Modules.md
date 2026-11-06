@@ -20,7 +20,9 @@ treeView-beta
 │   ├── models ## domain models and repositories
 │   ├── modules ## module and submodule controllers
 │   ├── providers ## database abstracted SQL providers
+│   ├── reports ## Xolmis Report Subsystem and report templates
 │   ├── screens ## main application forms
+│   ├── tests ## automated tests
 │   ├── utils ## shared libraries
 │   ├── ufrm_main.pp ## main form
 │   ├── Xolmis.lpi
