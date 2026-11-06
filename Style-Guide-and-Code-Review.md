@@ -59,6 +59,7 @@ Prefix | Domain or Purpose | Subfolder | Example
 `uedt_` | Edit dialogs | `/source/edit_dialogs` | `uedt_capture.pp`
 `models_` | Data model units | `/source/models` | `models_breeding.pp`
 `io_` | File import and export units | `/source/io` | `io_csv.pp`
+`xrs_` | Xolmis Report Subsystem units | `/source/reports` | `xrs_simplelist.pp`
 `ufrm_` | Forms that open in tabs | `/source/screens` | `ufrm_customgrid.pp`
 `utils_` | Utilitary units | `/source/utils` | `utils_backup.pp`
 
