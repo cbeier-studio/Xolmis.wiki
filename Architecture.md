@@ -160,15 +160,17 @@ Responsibilities:
 
 Main units:
 
-- `source/screens/ufrm_printpreview.pp`
-- `source/data_modules/udm_reports.pp`
-- `reports/*.lrf`
+- `source/reports/xrs_core.pp`
+- `source/reports/xrs_mustache.pp`
+- `source/reports/xrs_renderer.pp`
+- `source/reports/xrs_simplelist.pp`
+- `source/reports/xrs_templates.rc`
+- `source/reports/*.html`
 
 Responsibilities:
 
-- LazReport preview, pagination, print, and PDF export.
-- Dedicated report datasets and field display translation.
-- External report templates (`.lrf`) for domain reports.
+- Report generation using HTML templates (Xolmis Report Subsystem - XRS, in development).
+- Preview, print and PDF export in the default internet browser.
 
 # Main dependency direction
 
