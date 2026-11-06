@@ -20,7 +20,9 @@ Format | Description | Import | Export
 [eBird Record Format](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorRecordFormat) | CSV file used to exchange data with eBird | ✔️ Yes | 📝 Planned
 [Darwin Core](https://dwc.tdwg.org/) | Biodiversity data standard by TDWG; used for species occurrence records | 📝 Planned | 📝 Planned
 [EML](https://eml.ecoinformatics.org/) | Ecological Metadata Language; metadata standard for ecological datasets | 📝 Planned | 📝 Planned
-`.pdf` | Portable Document Format; print-friendly exports of reports | ❌ No | ✔️ Yes
+`.pdf` | Portable Document Format; print-friendly exports of reports | ❌ No | ✔️ Yes\*
+
+\* PDF export available in the default internet browser, used to preview generated reports.
 
 > [!NOTE]
 > Export options include format and field selection, with previous filtering.
