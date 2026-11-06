@@ -28,7 +28,6 @@ Click on a section below to get started:
 - [FPDoc and Technical Documentation](https://github.com/cbeier-studio/Xolmis/wiki/FPDoc-and-Technical-Documentation)
 - [How to Contribute](https://github.com/cbeier-studio/Xolmis/wiki/How-to-Contribute)
 - [Building Xolmis](https://github.com/cbeier-studio/Xolmis/wiki/Building-Xolmis)
-- [Roadmap and Future Plans](https://github.com/cbeier-studio/Xolmis/wiki/Roadmap-and-Future-Plans)
 - [Data Formats and Interoperability](https://github.com/cbeier-studio/Xolmis/wiki/Data-Formats-and-Interoperability)
 
 ## Need Support or Want to Get Involved?
