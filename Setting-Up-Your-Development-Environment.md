@@ -52,14 +52,13 @@ Dependencies needed to build the Xolmis from source.
 - [**SynEdit**](https://wiki.lazarus.freepascal.org/SynEdit): `SynEdit` 1.0, `SynEditDsgn` 1.0
 - [**LazDBExport**](https://wiki.freepascal.org/lazdbexport): `lazdbexport` 1.0
 - [**Printer4Lazarus**](https://wiki.freepascal.org/Using_the_printer): `Printer4Lazarus` 0.5
-- [**LazReport**](https://wiki.freepascal.org/LazReport_Documentation): `lazreport` 1.0, `lr_pdfexport` 0.9, `lr_DialogDesign` 0.3.1
 - [**MemDataSet**](https://wiki.freepascal.org/TMemDataset): `MemDSLaz` 2.1
+- [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 
 ## Online Package Manager
 
 - [**Dynamic Database Controls**](https://github.com/MWASoftware/ibcontrols): `ibcontrols` 1.0.1
 - [**HashLib4Pascal**](https://github.com/Xor-el/HashLib4Pascal): `HashLib4PascalPackage` 4.2
-- [**TAChart**](https://wiki.lazarus.freepascal.org/TAChart): `TAChartLazarusPkg` 1.0, `TAChartBgra` 1.0
 - [**MapViewer**](https://wiki.lazarus.freepascal.org/LazMapViewer): `lazMapViewerPkg` 1.0.2+, `lazmapviewer_bgra` 1.0.2+
 - [**BGRA Bitmap**](https://github.com/bgrabitmap/bgrabitmap): `BGRABitmapPack` 11.6.6+
 - [**BGRA Controls**](https://github.com/bgrabitmap/bgracontrols): `bgracontrols` 9.0.2+
@@ -78,3 +77,4 @@ Dependencies needed to build the Xolmis from source.
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
 - [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, *do not need to be installed*.
 - [**Pixie HTML Rendering Engine**](https://gitlab.com/retrofoxed/pixie): `Pixie.Package.Lazarus` 1.0; *needs to be installed manually*.
+- [**mORMot**](https://github.com/synopse/mORMot): `mormot_base` 1.18; *needs to be installed manually*.
