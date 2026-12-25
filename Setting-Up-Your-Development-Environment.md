@@ -67,14 +67,15 @@ Dependencies needed to build the Xolmis from source.
 - [**ATFlatControls**](https://github.com/Alexey-T/ATFlatControls): `atflatcontrols_package` 2.3
 - **Virtual DB Grid**: `virtualdbgrid_package` 0.1
 - [**Unique Instance**](https://wiki.freepascal.org/UniqueInstance): `uniqueinstance_package` 1.1
+- [**LazDark**](https://github.com/senecovian/LazDark): `LazDarkRuntime` 0.3+
 
 ## Custom packages
 
-- **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
+- [**Modern Controls**](https://github.com/cbeier-studio/ModernControls): `moderncontrols` 0.1+; *needs to be installed manually*.
+- **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*. **Deprecated, will be removed in the future.**
 
 ## Other packages
 
 - [**FPExif**](https://sourceforge.net/p/lazarus-ccr/svn/HEAD/tree/components/fpexif/): `fpexif_pkg` 0.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*.
-- [**MetaDarkStyle**](https://github.com/zamtmn/metadarkstyle): `metadarkstyle` 0.9+ **Windows only**; provided in the [source/metadarkstyle](https://github.com/cbeier-studio/Xolmis/tree/main/source/metadarkstyle) folder, *do not need to be installed*.
 - [**Pixie HTML Rendering Engine**](https://gitlab.com/retrofoxed/pixie): `Pixie.Package.Lazarus` 1.0; *needs to be installed manually*.
 - [**mORMot**](https://github.com/synopse/mORMot): `mormot_base` 1.18; *needs to be installed manually*.
