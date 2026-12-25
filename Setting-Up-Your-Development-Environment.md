@@ -71,7 +71,7 @@ Dependencies needed to build the Xolmis from source.
 
 ## Custom packages
 
-- [**Modern Controls**](https://github.com/cbeier-studio/ModernControls): `moderncontrols` 0.1+; *needs to be installed manually*.
+- [**Modern Controls**](https://github.com/cbeier-studio/ModernControls): `moderncontrols` 0.1+, `moderndbcontrols` 0.1+; *needs to be installed manually*.
 - **CBS**: `cbs_pack` 0.2.1; provided in the [components](https://github.com/cbeier-studio/Xolmis/tree/main/components) folder, *needs to be installed manually*. **Deprecated, will be removed in the future.**
 
 ## Other packages
